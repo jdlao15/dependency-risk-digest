@@ -2,10 +2,10 @@
   {
     "week": "Week 48, 2026",
     "dateRange": "Nov 23 - Nov 29",
-    "risky": 29,
+    "risky": 28,
     "breaking": 3,
     "security": 1,
-    "safe": 53,
+    "safe": 54,
     "total": 82,
     "topSignals": [
       {
@@ -45,6 +45,15 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
+        "packageName": "lucide-react",
+        "route": "/package/lucide-react/1.83.0",
+        "risk": "review",
+        "newVersion": "1.83.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
         "packageName": "@babel/preset-env",
         "route": "/package/babel-preset-env/8.1.4",
         "risk": "review",
@@ -63,15 +72,6 @@
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.82.0",
-        "risk": "review",
-        "newVersion": "1.82.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
         "packageName": "vite",
         "route": "/package/vite/8.4.0",
         "risk": "review",
@@ -82,7 +82,7 @@
       }
     ],
     "route": "/weekly/2026-w48",
-    "generatedAt": "2026-11-27T22:03:17.822Z"
+    "generatedAt": "2026-11-28T20:59:43.807Z"
   },
   {
     "week": "Week 47, 2026",

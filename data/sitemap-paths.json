@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T22:03:17.822Z",
+  "generatedAt": "2026-11-28T20:59:43.807Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -17,7 +17,7 @@
     "/package/astro",
     "/package/astro/7.4.13",
     "/package/autoprefixer",
-    "/package/autoprefixer/10.7.0",
+    "/package/autoprefixer/10.7.1",
     "/package/axios",
     "/package/axios/1.21.1",
     "/package/babel-core",
@@ -67,7 +67,7 @@
     "/package/lodash",
     "/package/lodash/4.18.1",
     "/package/lucide-react",
-    "/package/lucide-react/1.82.0",
+    "/package/lucide-react/1.83.0",
     "/package/minimist",
     "/package/minimist/1.2.8",
     "/package/msw",
