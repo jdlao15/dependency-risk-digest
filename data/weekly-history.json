@@ -1,18 +1,18 @@
 [
   {
     "week": "Week 49, 2026",
-    "dateRange": "Nov 23 - Nov 29",
-    "risky": 29,
+    "dateRange": "Nov 30 - Dec 6",
+    "risky": 27,
     "breaking": 3,
     "security": 1,
-    "safe": 53,
+    "safe": 55,
     "total": 82,
     "topSignals": [
       {
         "packageName": "nuxt",
-        "route": "/package/nuxt/4.7.0",
+        "route": "/package/nuxt/4.7.1",
         "risk": "critical",
-        "newVersion": "4.7.0",
+        "newVersion": "4.7.1",
         "reason": "Critical OSV vulnerability signal found for this release.",
         "recommendedAction": "Update recommended. Prioritize this package before routine maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Critical vulnerability signals can affect production applications or build systems with little warning."
@@ -45,10 +45,10 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
-        "packageName": "rollup",
-        "route": "/package/rollup/4.69.0",
+        "packageName": "@reduxjs/toolkit",
+        "route": "/package/reduxjs-toolkit/2.16.0",
         "risk": "review",
-        "newVersion": "4.69.0",
+        "newVersion": "2.16.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -82,7 +82,7 @@
       }
     ],
     "route": "/weekly/2026-w49",
-    "generatedAt": "2026-11-29T21:20:11.736Z"
+    "generatedAt": "2026-12-01T03:55:36.963Z"
   },
   {
     "week": "Week 48, 2026",
