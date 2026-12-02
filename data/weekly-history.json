@@ -2,10 +2,10 @@
   {
     "week": "Week 49, 2026",
     "dateRange": "Nov 30 - Dec 6",
-    "risky": 27,
-    "breaking": 3,
+    "risky": 26,
+    "breaking": 5,
     "security": 1,
-    "safe": 55,
+    "safe": 56,
     "total": 82,
     "topSignals": [
       {
@@ -16,6 +16,24 @@
         "reason": "Critical OSV vulnerability signal found for this release.",
         "recommendedAction": "Update recommended. Prioritize this package before routine maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Critical vulnerability signals can affect production applications or build systems with little warning."
+      },
+      {
+        "packageName": "@storybook/react",
+        "route": "/package/storybook-react/11.0.0",
+        "risk": "breaking",
+        "newVersion": "11.0.0",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
+      },
+      {
+        "packageName": "storybook",
+        "route": "/package/storybook/11.0.0",
+        "risk": "breaking",
+        "newVersion": "11.0.0",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
         "packageName": "@testing-library/jest-dom",
@@ -45,44 +63,26 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
-        "packageName": "@reduxjs/toolkit",
-        "route": "/package/reduxjs-toolkit/2.16.0",
-        "risk": "review",
-        "newVersion": "2.16.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
         "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.84.0",
+        "route": "/package/lucide-react/1.86.0",
         "risk": "review",
-        "newVersion": "1.84.0",
+        "newVersion": "1.86.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "@babel/preset-env",
-        "route": "/package/babel-preset-env/8.1.4",
+        "packageName": "cypress",
+        "route": "/package/cypress/16.5.0",
         "risk": "review",
-        "newVersion": "8.1.4",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "eslint",
-        "route": "/package/eslint/10.16.0",
-        "risk": "review",
-        "newVersion": "10.16.0",
+        "newVersion": "16.5.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w49",
-    "generatedAt": "2026-12-01T03:55:36.963Z"
+    "generatedAt": "2026-12-02T11:50:57.795Z"
   },
   {
     "week": "Week 48, 2026",
