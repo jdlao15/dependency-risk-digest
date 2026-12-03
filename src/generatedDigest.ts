@@ -1,24 +1,24 @@
 import type { ReleaseItem, SeoRoute, WeeklyDigest } from "./types";
 
-export const generatedAt = "2026-12-02T11:50:57.795Z";
+export const generatedAt = "2026-12-03T15:54:49.324Z";
 export const generationFailures = [];
 export const weeklyDigest: WeeklyDigest = {
   "week": "Week 49, 2026",
   "dateRange": "Nov 30 - Dec 6",
-  "risky": 26,
-  "breaking": 5,
+  "risky": 28,
+  "breaking": 3,
   "security": 1,
-  "safe": 56,
+  "safe": 54,
   "total": 82
 };
 export const digestArchive: WeeklyDigest[] = [
   {
     "week": "Week 49, 2026",
     "dateRange": "Nov 30 - Dec 6",
-    "risky": 26,
-    "breaking": 5,
+    "risky": 28,
+    "breaking": 3,
     "security": 1,
-    "safe": 56,
+    "safe": 54,
     "total": 82,
     "topSignals": [
       {
@@ -29,24 +29,6 @@ export const digestArchive: WeeklyDigest[] = [
         "reason": "Critical OSV vulnerability signal found for this release.",
         "recommendedAction": "Update recommended. Prioritize this package before routine maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Critical vulnerability signals can affect production applications or build systems with little warning."
-      },
-      {
-        "packageName": "@storybook/react",
-        "route": "/package/storybook-react/11.0.0",
-        "risk": "breaking",
-        "newVersion": "11.0.0",
-        "reason": "Major version release detected.",
-        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
-        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
-      },
-      {
-        "packageName": "storybook",
-        "route": "/package/storybook/11.0.0",
-        "risk": "breaking",
-        "newVersion": "11.0.0",
-        "reason": "Major version release detected.",
-        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
-        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
         "packageName": "@testing-library/jest-dom",
@@ -77,25 +59,43 @@ export const digestArchive: WeeklyDigest[] = [
       },
       {
         "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.86.0",
+        "route": "/package/lucide-react/1.87.0",
         "risk": "review",
-        "newVersion": "1.86.0",
+        "newVersion": "1.87.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "cypress",
-        "route": "/package/cypress/16.5.0",
+        "packageName": "next",
+        "route": "/package/next/16.5.0",
         "risk": "review",
         "newVersion": "16.5.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "svelte",
+        "route": "/package/svelte/5.60.0",
+        "risk": "review",
+        "newVersion": "5.60.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@babel/preset-react",
+        "route": "/package/babel-preset-react/8.1.5",
+        "risk": "review",
+        "newVersion": "8.1.5",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w49",
-    "generatedAt": "2026-12-02T11:50:57.795Z"
+    "generatedAt": "2026-12-03T15:54:49.324Z"
   },
   {
     "week": "Week 48, 2026",
@@ -2317,7 +2317,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.7.0",
     "newVersion": "4.7.1",
     "releaseDate": "2026-11-30",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "critical",
     "category": "Verified vulnerability",
@@ -2355,88 +2355,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "storybook-react-11-0-0",
-    "packageName": "@storybook/react",
-    "packageSlug": "storybook-react",
-    "description": "React component workshop",
-    "oldVersion": "10.6.10",
-    "newVersion": "11.0.0",
-    "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
-    "isRecent": true,
-    "risk": "breaking",
-    "category": "Major version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Major version release detected.",
-    "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds.",
-    "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
-    "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
-    "whatChanged": "GitHub release note found: v11.0.0.",
-    "githubReleaseTitle": "v11.0.0",
-    "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0",
-    "githubReleaseTag": "v11.0.0",
-    "githubReleasePublishedAt": "2026-12-01T15:15:50Z",
-    "releaseNotesExcerpt": "11.0.0 > Ergonomic UI development for human and agents Agent-ready React, Vue, Angular, Web Components, Svelte: :building_construction: Automated setup and upgrade :brain: Optimized docgen and code examples :white_check_mark: Typesafe stories :test_tube: Fast component testing :e",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/storybook-react/11.0.0",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/@storybook/react"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/storybookjs/storybook"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0"
-      }
-    ]
-  },
-  {
-    "id": "storybook-11-0-0",
-    "packageName": "storybook",
-    "packageSlug": "storybook",
-    "description": "Component documentation",
-    "oldVersion": "10.6.10",
-    "newVersion": "11.0.0",
-    "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
-    "isRecent": true,
-    "risk": "breaking",
-    "category": "Major version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Major version release detected.",
-    "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
-    "whatChanged": "GitHub release note found: v11.0.0.",
-    "githubReleaseTitle": "v11.0.0",
-    "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0",
-    "githubReleaseTag": "v11.0.0",
-    "githubReleasePublishedAt": "2026-12-01T15:15:50Z",
-    "releaseNotesExcerpt": "11.0.0 > Ergonomic UI development for human and agents Agent-ready React, Vue, Angular, Web Components, Svelte: :building_construction: Automated setup and upgrade :brain: Optimized docgen and code examples :white_check_mark: Typesafe stories :test_tube: Fast component testing :e",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
-    "route": "/package/storybook/11.0.0",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/storybook"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/storybookjs/storybook"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0"
-      }
-    ]
-  },
-  {
     "id": "testing-library-jest-dom-8-0-0",
     "packageName": "@testing-library/jest-dom",
     "packageSlug": "testing-library-jest-dom",
@@ -2444,7 +2362,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.0.1",
     "newVersion": "8.0.0",
     "releaseDate": "2026-11-19",
-    "publishedAgo": "published 13 days ago",
+    "publishedAgo": "published 14 days ago",
     "isRecent": true,
     "risk": "breaking",
     "category": "Major version",
@@ -2485,7 +2403,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.5.1",
     "newVersion": "9.0.0",
     "releaseDate": "2026-10-14",
-    "publishedAgo": "published 48 days ago",
+    "publishedAgo": "published 50 days ago",
     "isRecent": false,
     "risk": "breaking",
     "category": "Major version",
@@ -2526,7 +2444,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.0.3",
     "newVersion": "7.0.2",
     "releaseDate": "2026-07-08",
-    "publishedAgo": "published 146 days ago",
+    "publishedAgo": "published 147 days ago",
     "isRecent": false,
     "risk": "breaking",
     "category": "Major version",
@@ -2560,13 +2478,13 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "lucide-react-1-86-0",
+    "id": "lucide-react-1-87-0",
     "packageName": "lucide-react",
     "packageSlug": "lucide-react",
     "description": "React icon library",
-    "oldVersion": "1.85.0",
-    "newVersion": "1.86.0",
-    "releaseDate": "2026-12-02",
+    "oldVersion": "1.86.0",
+    "newVersion": "1.87.0",
+    "releaseDate": "2026-12-03",
     "publishedAgo": "published today",
     "isRecent": true,
     "risk": "review",
@@ -2577,14 +2495,14 @@ export const releases: ReleaseItem[] = [
     "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
     "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
     "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-    "whatChanged": "GitHub release note found: Version 1.86.0.",
-    "githubReleaseTitle": "Version 1.86.0",
-    "githubReleaseUrl": "https://github.com/lucide-icons/lucide/releases/tag/1.86.0",
-    "githubReleaseTag": "1.86.0",
-    "githubReleasePublishedAt": "2026-12-02T06:06:22Z",
-    "releaseNotesExcerpt": "What's Changed chore(deps): bump react-router from 8.3.1 to 8.5.1 by @dependabot[bot] in https://github.com/lucide-icons/lucide/pull/5349 fix(packages): only remove aria-hidden when an accessibility prop is set by @ericfennis in https://github.com/lucide-icons/lucide/pull/5347 fe",
+    "whatChanged": "GitHub release note found: Version 1.87.0.",
+    "githubReleaseTitle": "Version 1.87.0",
+    "githubReleaseUrl": "https://github.com/lucide-icons/lucide/releases/tag/1.87.0",
+    "githubReleaseTag": "1.87.0",
+    "githubReleasePublishedAt": "2026-12-03T06:06:39Z",
+    "releaseNotesExcerpt": "What's Changed fix(icons): unify send, navigation, and mouse-pointer designs by @karsa-mistmere in https://github.com/lucide-icons/lucide/pull/5354 feat(icons): added user-round-stethoscope icon by @AdeboyeDN in https://github.com/lucide-icons/lucide/pull/3123 feat(@lucide/lab): ",
     "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/lucide-react/1.86.0",
+    "route": "/package/lucide-react/1.87.0",
     "sourceLinks": [
       {
         "label": "npm",
@@ -2596,7 +2514,208 @@ export const releases: ReleaseItem[] = [
       },
       {
         "label": "GitHub release",
-        "href": "https://github.com/lucide-icons/lucide/releases/tag/1.86.0"
+        "href": "https://github.com/lucide-icons/lucide/releases/tag/1.87.0"
+      }
+    ]
+  },
+  {
+    "id": "next-16-5-0",
+    "packageName": "next",
+    "packageSlug": "next",
+    "description": "React framework",
+    "oldVersion": "16.4.6",
+    "newVersion": "16.5.0",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Minor version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Minor version release detected with no OSV match.",
+    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "Review if used. Batch with normal dependency maintenance.",
+    "whatChanged": "Minor next 16.5.0 release detected; review if used in production paths.",
+    "githubReleaseTitle": "",
+    "githubReleaseUrl": "",
+    "githubReleaseTag": "",
+    "githubReleasePublishedAt": "",
+    "releaseNotesExcerpt": "",
+    "releaseNotesStatus": "No GitHub repository detected from npm metadata.",
+    "route": "/package/next/16.5.0",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/next"
+      },
+      {
+        "label": "Repository",
+        "href": "vercel/next.js"
+      }
+    ]
+  },
+  {
+    "id": "svelte-5-60-0",
+    "packageName": "svelte",
+    "packageSlug": "svelte",
+    "description": "Compiler-based UI framework",
+    "oldVersion": "5.59.2",
+    "newVersion": "5.60.0",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published 1 day ago",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Minor version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Minor version release detected with no OSV match.",
+    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+    "whatChanged": "GitHub release note found: svelte@5.60.0.",
+    "githubReleaseTitle": "svelte@5.60.0",
+    "githubReleaseUrl": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0",
+    "githubReleaseTag": "svelte@5.60.0",
+    "githubReleasePublishedAt": "2026-12-02T15:42:12Z",
+    "releaseNotesExcerpt": "Minor Changes feat: allow bind:this in custom renderers (#19467) Patch Changes fix: remove more browser globals access in custom renderers accessible code (#19458) fix: preserve function-valued spread attributes with custom renderers (#19433) fix: make svelte/internal/init-operat",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/svelte/5.60.0",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/svelte"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/sveltejs/svelte"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0"
+      }
+    ]
+  },
+  {
+    "id": "babel-preset-react-8-1-5",
+    "packageName": "@babel/preset-react",
+    "packageSlug": "babel-preset-react",
+    "description": "Babel React preset",
+    "oldVersion": "8.0.1",
+    "newVersion": "8.1.5",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Minor version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Minor version release detected with no OSV match.",
+    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+    "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
+    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+    "whatChanged": "GitHub release note found: v8.1.5.",
+    "githubReleaseTitle": "v8.1.5",
+    "githubReleaseUrl": "https://github.com/babel/babel/releases/tag/v8.1.5",
+    "githubReleaseTag": "v8.1.5",
+    "githubReleasePublishedAt": "2026-12-02T17:30:56Z",
+    "releaseNotesExcerpt": "v8.1.5 (2026-12-02) :eyeglasses: Spec Compliance babel-parser * #18757 fix: infer ESM from using and for await (@liuxingbaoyu) :bug: Bug Fix babel-plugin-transform-typescript * #18779 fix(typescript): register the namespace assignment (@JLHwung) babel-plugin-transform-arrow-funct",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
+    "route": "/package/babel-preset-react/8.1.5",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/@babel/preset-react"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/babel/babel"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/babel/babel/releases/tag/v8.1.5"
+      }
+    ]
+  },
+  {
+    "id": "axios-1-22-0",
+    "packageName": "axios",
+    "packageSlug": "axios",
+    "description": "HTTP client",
+    "oldVersion": "1.21.1",
+    "newVersion": "1.22.0",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Minor version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Minor version release detected with no OSV match.",
+    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+    "whatChanged": "GitHub release note found: v1.22.0.",
+    "githubReleaseTitle": "v1.22.0",
+    "githubReleaseUrl": "https://github.com/axios/axios/releases/tag/v1.22.0",
+    "githubReleaseTag": "v1.22.0",
+    "githubReleasePublishedAt": "2026-12-02T07:35:55Z",
+    "releaseNotesExcerpt": "v1.22.0 (December 2, 2026) This release fixes several request-validation and adapter edge cases (nullish URLs, negative timeouts, fetch stream cleanup), ports five recent v0.x fixes to v1.x, removes proxy-from-env as a runtime dependency, and includes documentation updates and ro",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/axios/1.22.0",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/axios"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/axios/axios"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/axios/axios/releases/tag/v1.22.0"
+      }
+    ]
+  },
+  {
+    "id": "pnpm-12-26-0",
+    "packageName": "pnpm",
+    "packageSlug": "pnpm",
+    "description": "Package manager",
+    "oldVersion": "12.25.1",
+    "newVersion": "12.26.0",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published 1 day ago",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Minor version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Minor version release detected with no OSV match.",
+    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+    "whatChanged": "GitHub release note found: pnpm 12.26.",
+    "githubReleaseTitle": "pnpm 12.26",
+    "githubReleaseUrl": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
+    "githubReleaseTag": "v12.26.0",
+    "githubReleasePublishedAt": "2026-12-02T00:41:13Z",
+    "releaseNotesExcerpt": "This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate supportedArchitectures lists for lockfile coverage and local downloads, and adds sideEffectsCache.key for builds that target other runtimes. The release c",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/pnpm/12.26.0",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/pnpm"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/pnpm/pnpm"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0"
       }
     ]
   },
@@ -2608,7 +2727,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "16.4.0",
     "newVersion": "16.5.0",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2649,7 +2768,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.15.0",
     "newVersion": "2.16.0",
     "releaseDate": "2026-11-29",
-    "publishedAgo": "published 2 days ago",
+    "publishedAgo": "published 3 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2683,47 +2802,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "babel-preset-env-8-1-4",
-    "packageName": "@babel/preset-env",
-    "packageSlug": "babel-preset-env",
-    "description": "Babel environment preset",
-    "oldVersion": "8.0.7",
-    "newVersion": "8.1.4",
-    "releaseDate": "2026-11-27",
-    "publishedAgo": "published 4 days ago",
-    "isRecent": true,
-    "risk": "review",
-    "category": "Minor version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Minor version release detected with no OSV match.",
-    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-    "whatChanged": "GitHub release note found: v8.1.4.",
-    "githubReleaseTitle": "v8.1.4",
-    "githubReleaseUrl": "https://github.com/babel/babel/releases/tag/v8.1.4",
-    "githubReleaseTag": "v8.1.4",
-    "githubReleasePublishedAt": "2026-11-27T19:42:00Z",
-    "releaseNotesExcerpt": "v8.1.4 (2026-11-27) :bug: Bug Fix babel-plugin-transform-typescript * #18734 Fix ts enum negative and block merge (@joellemd) * #18719 fix(ts): don't share enum values between nested enums with the same name (@joellemd) babel-generator * #18728 fix(generator): avoid newlines and ",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
-    "route": "/package/babel-preset-env/8.1.4",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/@babel/preset-env"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/babel/babel"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/babel/babel/releases/tag/v8.1.4"
-      }
-    ]
-  },
-  {
     "id": "eslint-10-16-0",
     "packageName": "eslint",
     "packageSlug": "eslint",
@@ -2731,7 +2809,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "10.15.0",
     "newVersion": "10.16.0",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 4 days ago",
+    "publishedAgo": "published 5 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2772,7 +2850,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.6.0",
     "newVersion": "6.7.0",
     "releaseDate": "2026-11-24",
-    "publishedAgo": "published 7 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2813,7 +2891,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.73.0",
     "newVersion": "8.74.0",
     "releaseDate": "2026-11-23",
-    "publishedAgo": "published 8 days ago",
+    "publishedAgo": "published 9 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2854,7 +2932,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.73.0",
     "newVersion": "8.74.0",
     "releaseDate": "2026-11-23",
-    "publishedAgo": "published 8 days ago",
+    "publishedAgo": "published 9 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2895,7 +2973,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "9.5.0",
     "newVersion": "9.6.0",
     "releaseDate": "2026-11-23",
-    "publishedAgo": "published 9 days ago",
+    "publishedAgo": "published 10 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2936,7 +3014,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.112.2",
     "newVersion": "5.113.0",
     "releaseDate": "2026-11-19",
-    "publishedAgo": "published 12 days ago",
+    "publishedAgo": "published 13 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2977,7 +3055,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "14.13.0",
     "newVersion": "14.14.0",
     "releaseDate": "2026-11-13",
-    "publishedAgo": "published 18 days ago",
+    "publishedAgo": "published 20 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3014,7 +3092,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.91.0",
     "newVersion": "7.92.0",
     "releaseDate": "2026-11-11",
-    "publishedAgo": "published 21 days ago",
+    "publishedAgo": "published 22 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3055,7 +3133,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.0.16",
     "newVersion": "5.1.0",
     "releaseDate": "2026-11-06",
-    "publishedAgo": "published 25 days ago",
+    "publishedAgo": "published 27 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3096,7 +3174,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "17.0.2",
     "newVersion": "17.1.0",
     "releaseDate": "2026-11-04",
-    "publishedAgo": "published 27 days ago",
+    "publishedAgo": "published 28 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3137,7 +3215,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.37.0",
     "newVersion": "3.38.0",
     "releaseDate": "2026-11-03",
-    "publishedAgo": "published 28 days ago",
+    "publishedAgo": "published 29 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3178,7 +3256,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.1.0",
     "newVersion": "2.2.0",
     "releaseDate": "2026-10-09",
-    "publishedAgo": "published 54 days ago",
+    "publishedAgo": "published 55 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3219,7 +3297,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.2.7",
     "newVersion": "19.3.0",
     "releaseDate": "2026-09-09",
-    "publishedAgo": "published 83 days ago",
+    "publishedAgo": "published 84 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3256,7 +3334,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.3.0",
     "newVersion": "4.4.0",
     "releaseDate": "2026-05-29",
-    "publishedAgo": "published 186 days ago",
+    "publishedAgo": "published 187 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3372,6 +3450,211 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
+    "id": "vue-3-5-47",
+    "packageName": "vue",
+    "packageSlug": "vue",
+    "description": "Progressive JavaScript framework",
+    "oldVersion": "3.5.46",
+    "newVersion": "3.5.47",
+    "releaseDate": "2026-12-03",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: v3.5.47.",
+    "githubReleaseTitle": "v3.5.47",
+    "githubReleaseUrl": "https://github.com/vuejs/core/releases/tag/v3.5.47",
+    "githubReleaseTag": "v3.5.47",
+    "githubReleasePublishedAt": "2026-12-03T07:08:42Z",
+    "releaseNotesExcerpt": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/vue/3.5.47",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/vue"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/vuejs/core"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/vuejs/core/releases/tag/v3.5.47"
+      }
+    ]
+  },
+  {
+    "id": "prettier-3-10-2",
+    "packageName": "prettier",
+    "packageSlug": "prettier",
+    "description": "Code formatter",
+    "oldVersion": "3.10.1",
+    "newVersion": "3.10.2",
+    "releaseDate": "2026-12-03",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Developer tooling, type checking, and code-quality gates.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: 3.10.2.",
+    "githubReleaseTitle": "3.10.2",
+    "githubReleaseUrl": "https://github.com/prettier/prettier/releases/tag/3.10.2",
+    "githubReleaseTag": "3.10.2",
+    "githubReleasePublishedAt": "2026-12-03T08:37:46Z",
+    "releaseNotesExcerpt": "Flow: Support definite assignment assertions in Flow (https://github.com/prettier/prettier/pull/20657 by @noschiff) JavaScript: Fix missing semicolon after prettier-ignored class property (https://github.com/prettier/prettier/pull/20557 by @kovsu) Miscellaneous: Do not infer .esl",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/prettier/3.10.2",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/prettier"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/prettier/prettier"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/prettier/prettier/releases/tag/3.10.2"
+      }
+    ]
+  },
+  {
+    "id": "apollo-client-4-3-9",
+    "packageName": "@apollo/client",
+    "packageSlug": "apollo-client",
+    "description": "GraphQL client",
+    "oldVersion": "4.3.8",
+    "newVersion": "4.3.9",
+    "releaseDate": "2026-12-03",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: @apollo/client@4.3.9.",
+    "githubReleaseTitle": "@apollo/client@4.3.9",
+    "githubReleaseUrl": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.9",
+    "githubReleaseTag": "@apollo/client@4.3.9",
+    "githubReleasePublishedAt": "2026-12-03T01:51:24Z",
+    "releaseNotesExcerpt": "Patch Changes #13539 1682553 Thanks @jerelmiller! - Fix accidental widening of TVariables type in some APIs that inferred TVariables from the variables option. TVariables is now inferred only from the TypedDocumentNode. Affected APIs include: - client.readFragment - client.writeF",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/apollo-client/4.3.9",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/@apollo/client"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/apollographql/apollo-client"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.9"
+      }
+    ]
+  },
+  {
+    "id": "storybook-react-11-0-2",
+    "packageName": "@storybook/react",
+    "packageSlug": "storybook-react",
+    "description": "React component workshop",
+    "oldVersion": "11.0.1",
+    "newVersion": "11.0.2",
+    "releaseDate": "2026-12-03",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: v11.0.2.",
+    "githubReleaseTitle": "v11.0.2",
+    "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.2",
+    "githubReleaseTag": "v11.0.2",
+    "githubReleasePublishedAt": "2026-12-03T12:57:38Z",
+    "releaseNotesExcerpt": "11.0.2 Addon A11y: Always pre-bundle axe-core on Vite - #37950, thanks @ndelangen! Addon Vitest: Reset the cursor once per page instead of before every story - #37951, thanks @ndelangen! Builder-Vite: Make \\storybook tools\\ ~25 ms (10%) faster in React-Vite projects by not loadin",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/storybook-react/11.0.2",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/@storybook/react"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/storybookjs/storybook"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.2"
+      }
+    ]
+  },
+  {
+    "id": "storybook-11-0-2",
+    "packageName": "storybook",
+    "packageSlug": "storybook",
+    "description": "Component documentation",
+    "oldVersion": "11.0.1",
+    "newVersion": "11.0.2",
+    "releaseDate": "2026-12-03",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: v11.0.2.",
+    "githubReleaseTitle": "v11.0.2",
+    "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.2",
+    "githubReleaseTag": "v11.0.2",
+    "githubReleasePublishedAt": "2026-12-03T12:57:38Z",
+    "releaseNotesExcerpt": "11.0.2 Addon A11y: Always pre-bundle axe-core on Vite - #37950, thanks @ndelangen! Addon Vitest: Reset the cursor once per page instead of before every story - #37951, thanks @ndelangen! Builder-Vite: Make \\storybook tools\\ ~25 ms (10%) faster in React-Vite projects by not loadin",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
+    "route": "/package/storybook/11.0.2",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/storybook"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/storybookjs/storybook"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.2"
+      }
+    ]
+  },
+  {
     "id": "vite-8-4-1",
     "packageName": "vite",
     "packageSlug": "vite",
@@ -3379,7 +3662,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.4.0",
     "newVersion": "8.4.1",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3420,7 +3703,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.69.2",
     "newVersion": "4.69.3",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3461,7 +3744,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.3.0",
     "newVersion": "6.3.1",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3495,6 +3778,88 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
+    "id": "babel-core-8-1-5",
+    "packageName": "@babel/core",
+    "packageSlug": "babel-core",
+    "description": "JavaScript compiler core",
+    "oldVersion": "8.1.4",
+    "newVersion": "8.1.5",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: v8.1.5.",
+    "githubReleaseTitle": "v8.1.5",
+    "githubReleaseUrl": "https://github.com/babel/babel/releases/tag/v8.1.5",
+    "githubReleaseTag": "v8.1.5",
+    "githubReleasePublishedAt": "2026-12-02T17:30:56Z",
+    "releaseNotesExcerpt": "v8.1.5 (2026-12-02) :eyeglasses: Spec Compliance babel-parser * #18757 fix: infer ESM from using and for await (@liuxingbaoyu) :bug: Bug Fix babel-plugin-transform-typescript * #18779 fix(typescript): register the namespace assignment (@JLHwung) babel-plugin-transform-arrow-funct",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/babel-core/8.1.5",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/@babel/core"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/babel/babel"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/babel/babel/releases/tag/v8.1.5"
+      }
+    ]
+  },
+  {
+    "id": "babel-preset-env-8-1-5",
+    "packageName": "@babel/preset-env",
+    "packageSlug": "babel-preset-env",
+    "description": "Babel environment preset",
+    "oldVersion": "8.1.4",
+    "newVersion": "8.1.5",
+    "releaseDate": "2026-12-02",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: v8.1.5.",
+    "githubReleaseTitle": "v8.1.5",
+    "githubReleaseUrl": "https://github.com/babel/babel/releases/tag/v8.1.5",
+    "githubReleaseTag": "v8.1.5",
+    "githubReleasePublishedAt": "2026-12-02T17:30:56Z",
+    "releaseNotesExcerpt": "v8.1.5 (2026-12-02) :eyeglasses: Spec Compliance babel-parser * #18757 fix: infer ESM from using and for await (@liuxingbaoyu) :bug: Bug Fix babel-plugin-transform-typescript * #18779 fix(typescript): register the namespace assignment (@JLHwung) babel-plugin-transform-arrow-funct",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
+    "route": "/package/babel-preset-env/8.1.5",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/@babel/preset-env"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/babel/babel"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/babel/babel/releases/tag/v8.1.5"
+      }
+    ]
+  },
+  {
     "id": "angular-core-22-3-2",
     "packageName": "@angular/core",
     "packageSlug": "angular-core",
@@ -3502,7 +3867,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "22.3.0",
     "newVersion": "22.3.2",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3543,7 +3908,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.4.13",
     "newVersion": "7.4.14",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3584,7 +3949,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.65.1",
     "newVersion": "1.65.2",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3625,7 +3990,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.7.2",
     "newVersion": "3.7.3",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3666,7 +4031,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "11.2.13",
     "newVersion": "11.2.14",
     "releaseDate": "2026-11-29",
-    "publishedAgo": "published 2 days ago",
+    "publishedAgo": "published 3 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3700,88 +4065,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "pnpm-12-25-1",
-    "packageName": "pnpm",
-    "packageSlug": "pnpm",
-    "description": "Package manager",
-    "oldVersion": "12.25.0",
-    "newVersion": "12.25.1",
-    "releaseDate": "2026-11-29",
-    "publishedAgo": "published 2 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: pnpm 12.25.1.",
-    "githubReleaseTitle": "pnpm 12.25.1",
-    "githubReleaseUrl": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
-    "githubReleaseTag": "v12.25.1",
-    "githubReleasePublishedAt": "2026-11-29T22:40:44Z",
-    "releaseNotesExcerpt": "Patch Changes A crate installed globally with rustup can now run cargo and rustc outside a Rust project. pnpm sets stable as the default toolchain of the rustup it installs. cargo dylint failed with \"Could not find git dependency root\" before it had built its lint library. Add th",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/pnpm/12.25.1",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/pnpm"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/pnpm/pnpm"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1"
-      }
-    ]
-  },
-  {
-    "id": "babel-core-8-1-4",
-    "packageName": "@babel/core",
-    "packageSlug": "babel-core",
-    "description": "JavaScript compiler core",
-    "oldVersion": "8.1.3",
-    "newVersion": "8.1.4",
-    "releaseDate": "2026-11-27",
-    "publishedAgo": "published 4 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: v8.1.4.",
-    "githubReleaseTitle": "v8.1.4",
-    "githubReleaseUrl": "https://github.com/babel/babel/releases/tag/v8.1.4",
-    "githubReleaseTag": "v8.1.4",
-    "githubReleasePublishedAt": "2026-11-27T19:42:00Z",
-    "releaseNotesExcerpt": "v8.1.4 (2026-11-27) :bug: Bug Fix babel-plugin-transform-typescript * #18734 Fix ts enum negative and block merge (@joellemd) * #18719 fix(ts): don't share enum values between nested enums with the same name (@joellemd) babel-generator * #18728 fix(generator): avoid newlines and ",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/babel-core/8.1.4",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/@babel/core"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/babel/babel"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/babel/babel/releases/tag/v8.1.4"
-      }
-    ]
-  },
-  {
     "id": "postcss-8-5-34",
     "packageName": "postcss",
     "packageSlug": "postcss",
@@ -3789,7 +4072,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.5.33",
     "newVersion": "8.5.34",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 5 days ago",
+    "publishedAgo": "published 6 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3830,7 +4113,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "10.7.0",
     "newVersion": "10.7.1",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 4 days ago",
+    "publishedAgo": "published 5 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3871,7 +4154,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.23.0",
     "newVersion": "8.23.1",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 4 days ago",
+    "publishedAgo": "published 5 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3912,7 +4195,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.0.7",
     "newVersion": "3.0.8",
     "releaseDate": "2026-11-26",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3946,47 +4229,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "svelte-5-59-2",
-    "packageName": "svelte",
-    "packageSlug": "svelte",
-    "description": "Compiler-based UI framework",
-    "oldVersion": "5.59.1",
-    "newVersion": "5.59.2",
-    "releaseDate": "2026-11-25",
-    "publishedAgo": "published 6 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: svelte@5.59.2.",
-    "githubReleaseTitle": "svelte@5.59.2",
-    "githubReleaseUrl": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.59.2",
-    "githubReleaseTag": "svelte@5.59.2",
-    "githubReleasePublishedAt": "2026-11-25T17:07:50Z",
-    "releaseNotesExcerpt": "Patch Changes fix: catch errors in deferred await block branches with error boundaries (#19028) chore: bump devalue to 6.0.4 (#18857) fix: don't keep a stale value for a derived that disconnects while another batch is pending (#19426) fix: treat <!-- and --> in <style> as CSS tok",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/svelte/5.59.2",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/svelte"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/sveltejs/svelte"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.59.2"
-      }
-    ]
-  },
-  {
     "id": "solid-js-2-0-4",
     "packageName": "solid-js",
     "packageSlug": "solid-js",
@@ -3994,7 +4236,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.0.3",
     "newVersion": "2.0.4",
     "releaseDate": "2026-11-25",
-    "publishedAgo": "published 7 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4035,7 +4277,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.3.2",
     "newVersion": "19.3.3",
     "releaseDate": "2026-11-25",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4072,7 +4314,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.1.1",
     "newVersion": "5.1.2",
     "releaseDate": "2026-11-25",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4113,7 +4355,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.18.6",
     "newVersion": "7.18.7",
     "releaseDate": "2026-11-24",
-    "publishedAgo": "published 7 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4154,7 +4396,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.108.3",
     "newVersion": "5.108.4",
     "releaseDate": "2026-11-23",
-    "publishedAgo": "published 8 days ago",
+    "publishedAgo": "published 10 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4188,47 +4430,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "vue-3-5-46",
-    "packageName": "vue",
-    "packageSlug": "vue",
-    "description": "Progressive JavaScript framework",
-    "oldVersion": "3.5.45",
-    "newVersion": "3.5.46",
-    "releaseDate": "2026-11-20",
-    "publishedAgo": "published 12 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: v3.5.46.",
-    "githubReleaseTitle": "v3.5.46",
-    "githubReleaseUrl": "https://github.com/vuejs/core/releases/tag/v3.5.46",
-    "githubReleaseTag": "v3.5.46",
-    "githubReleasePublishedAt": "2026-11-20T08:18:41Z",
-    "releaseNotesExcerpt": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/vue/3.5.46",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/vue"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/vuejs/core"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/vuejs/core/releases/tag/v3.5.46"
-      }
-    ]
-  },
-  {
     "id": "turbo-2-11-13",
     "packageName": "turbo",
     "packageSlug": "turbo",
@@ -4236,7 +4437,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.11.12",
     "newVersion": "2.11.13",
     "releaseDate": "2026-11-18",
-    "publishedAgo": "published 13 days ago",
+    "publishedAgo": "published 15 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4270,47 +4471,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "prettier-3-10-1",
-    "packageName": "prettier",
-    "packageSlug": "prettier",
-    "description": "Code formatter",
-    "oldVersion": "3.10.0",
-    "newVersion": "3.10.1",
-    "releaseDate": "2026-11-12",
-    "publishedAgo": "published 20 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Developer tooling, type checking, and code-quality gates.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: 3.10.1.",
-    "githubReleaseTitle": "3.10.1",
-    "githubReleaseUrl": "https://github.com/prettier/prettier/releases/tag/3.10.1",
-    "githubReleaseTag": "3.10.1",
-    "githubReleasePublishedAt": "2026-11-12T07:08:43Z",
-    "releaseNotesExcerpt": "GraphQL: Fix empty selection set with comments (#20504 by @fisker) Changelog",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/prettier/3.10.1",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/prettier"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/prettier/prettier"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/prettier/prettier/releases/tag/3.10.1"
-      }
-    ]
-  },
-  {
     "id": "sass-1-108-2",
     "packageName": "sass",
     "packageSlug": "sass",
@@ -4318,7 +4478,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.108.1",
     "newVersion": "1.108.2",
     "releaseDate": "2026-11-11",
-    "publishedAgo": "published 21 days ago",
+    "publishedAgo": "published 22 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4352,125 +4512,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "next-16-4-6",
-    "packageName": "next",
-    "packageSlug": "next",
-    "description": "React framework",
-    "oldVersion": "16.4.5",
-    "newVersion": "16.4.6",
-    "releaseDate": "2026-11-09",
-    "publishedAgo": "published 22 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "Patch next 16.4.6 release detected with no OSV match.",
-    "githubReleaseTitle": "",
-    "githubReleaseUrl": "",
-    "githubReleaseTag": "",
-    "githubReleasePublishedAt": "",
-    "releaseNotesExcerpt": "",
-    "releaseNotesStatus": "No GitHub release matched this exact npm version tag; release notes are not attributed to this version.",
-    "route": "/package/next/16.4.6",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/next"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/vercel/next.js"
-      }
-    ]
-  },
-  {
-    "id": "axios-1-21-1",
-    "packageName": "axios",
-    "packageSlug": "axios",
-    "description": "HTTP client",
-    "oldVersion": "1.21.0",
-    "newVersion": "1.21.1",
-    "releaseDate": "2026-11-09",
-    "publishedAgo": "published 22 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: v1.21.1.",
-    "githubReleaseTitle": "v1.21.1",
-    "githubReleaseUrl": "https://github.com/axios/axios/releases/tag/v1.21.1",
-    "githubReleaseTag": "v1.21.1",
-    "githubReleasePublishedAt": "2026-11-09T11:08:55Z",
-    "releaseNotesExcerpt": "v1.21.1 - November 9, 2026 This release raises the minimum follow-redirects version to fix a published CVE, fixes a Next.js prerendering failure caused by the response duration timer, corrects the getAdapter typings, and includes documentation corrections, new test coverage, CI r",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/axios/1.21.1",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/axios"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/axios/axios"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/axios/axios/releases/tag/v1.21.1"
-      }
-    ]
-  },
-  {
-    "id": "apollo-client-4-3-8",
-    "packageName": "@apollo/client",
-    "packageSlug": "apollo-client",
-    "description": "GraphQL client",
-    "oldVersion": "4.3.7",
-    "newVersion": "4.3.8",
-    "releaseDate": "2026-11-09",
-    "publishedAgo": "published 22 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: @apollo/client@4.3.8.",
-    "githubReleaseTitle": "@apollo/client@4.3.8",
-    "githubReleaseUrl": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.8",
-    "githubReleaseTag": "@apollo/client@4.3.8",
-    "githubReleasePublishedAt": "2026-11-09T23:25:19Z",
-    "releaseNotesExcerpt": "Patch Changes #13470 6bc13c8 Thanks @phryneas! - Add a new option, batchHybridRequests to BatchHttpLink. This allows it to combine persisted and non-persisted queries in one shared batch.",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/apollo-client/4.3.8",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/@apollo/client"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/apollographql/apollo-client"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.8"
-      }
-    ]
-  },
-  {
     "id": "tailwindcss-4-3-5",
     "packageName": "tailwindcss",
     "packageSlug": "tailwindcss",
@@ -4478,7 +4519,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.3.4",
     "newVersion": "4.3.5",
     "releaseDate": "2026-11-06",
-    "publishedAgo": "published 25 days ago",
+    "publishedAgo": "published 27 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4519,7 +4560,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.16.21",
     "newVersion": "1.16.22",
     "releaseDate": "2026-11-05",
-    "publishedAgo": "published 27 days ago",
+    "publishedAgo": "published 28 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4560,7 +4601,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.8.5",
     "newVersion": "7.8.6",
     "releaseDate": "2026-11-02",
-    "publishedAgo": "published 29 days ago",
+    "publishedAgo": "published 30 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4601,7 +4642,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "21.0.3",
     "newVersion": "21.0.4",
     "releaseDate": "2026-10-20",
-    "publishedAgo": "published 42 days ago",
+    "publishedAgo": "published 43 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4642,7 +4683,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.3.0",
     "newVersion": "19.3.1",
     "releaseDate": "2026-10-14",
-    "publishedAgo": "published 48 days ago",
+    "publishedAgo": "published 49 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4683,7 +4724,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.3.0",
     "newVersion": "19.3.1",
     "releaseDate": "2026-10-14",
-    "publishedAgo": "published 48 days ago",
+    "publishedAgo": "published 49 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4724,7 +4765,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.6.6",
     "newVersion": "4.6.7",
     "releaseDate": "2026-10-12",
-    "publishedAgo": "published 50 days ago",
+    "publishedAgo": "published 51 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4765,7 +4806,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.3.0",
     "newVersion": "1.3.1",
     "releaseDate": "2026-10-12",
-    "publishedAgo": "published 50 days ago",
+    "publishedAgo": "published 51 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4802,7 +4843,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.3.0",
     "newVersion": "1.3.1",
     "releaseDate": "2026-10-12",
-    "publishedAgo": "published 50 days ago",
+    "publishedAgo": "published 51 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4839,7 +4880,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "14.0.2",
     "newVersion": "14.0.3",
     "releaseDate": "2026-10-10",
-    "publishedAgo": "published 53 days ago",
+    "publishedAgo": "published 54 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4880,7 +4921,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.0.1",
     "newVersion": "6.0.2",
     "releaseDate": "2026-10-05",
-    "publishedAgo": "published 57 days ago",
+    "publishedAgo": "published 58 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4921,7 +4962,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "30.5.1",
     "newVersion": "30.5.2",
     "releaseDate": "2026-09-18",
-    "publishedAgo": "published 74 days ago",
+    "publishedAgo": "published 76 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4962,7 +5003,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.9.0",
     "newVersion": "4.9.1",
     "releaseDate": "2026-09-02",
-    "publishedAgo": "published 90 days ago",
+    "publishedAgo": "published 91 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5003,7 +5044,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "16.3.2",
     "newVersion": "16.3.3",
     "releaseDate": "2026-08-27",
-    "publishedAgo": "published 96 days ago",
+    "publishedAgo": "published 97 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5044,7 +5085,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.11.22",
     "newVersion": "1.11.23",
     "releaseDate": "2026-08-17",
-    "publishedAgo": "published 106 days ago",
+    "publishedAgo": "published 108 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5085,7 +5126,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.5.0",
     "newVersion": "2.5.1",
     "releaseDate": "2026-08-12",
-    "publishedAgo": "published 111 days ago",
+    "publishedAgo": "published 113 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5126,7 +5167,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "0.28.1",
     "newVersion": "0.28.2",
     "releaseDate": "2026-08-08",
-    "publishedAgo": "published 115 days ago",
+    "publishedAgo": "published 116 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5160,43 +5201,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "babel-preset-react-8-0-1",
-    "packageName": "@babel/preset-react",
-    "packageSlug": "babel-preset-react",
-    "description": "Babel React preset",
-    "oldVersion": "8.0.0",
-    "newVersion": "8.0.1",
-    "releaseDate": "2026-06-17",
-    "publishedAgo": "published 168 days ago",
-    "isRecent": false,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "Patch @babel/preset-react 8.0.1 release detected with no OSV match.",
-    "githubReleaseTitle": "",
-    "githubReleaseUrl": "",
-    "githubReleaseTag": "",
-    "githubReleasePublishedAt": "",
-    "releaseNotesExcerpt": "",
-    "releaseNotesStatus": "No GitHub release matched this exact npm version tag; release notes are not attributed to this version.",
-    "route": "/package/babel-preset-react/8.0.1",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/@babel/preset-react"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/babel/babel"
-      }
-    ]
-  },
-  {
     "id": "remix-run-react-2-17-5",
     "packageName": "@remix-run/react",
     "packageSlug": "remix-run-react",
@@ -5204,7 +5208,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.17.4",
     "newVersion": "2.17.5",
     "releaseDate": "2026-06-01",
-    "publishedAgo": "published 183 days ago",
+    "publishedAgo": "published 185 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5241,7 +5245,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.18.0",
     "newVersion": "4.18.1",
     "releaseDate": "2026-04-01",
-    "publishedAgo": "published 244 days ago",
+    "publishedAgo": "published 245 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5282,7 +5286,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.16.0",
     "newVersion": "5.16.1",
     "releaseDate": "2026-02-10",
-    "publishedAgo": "published 294 days ago",
+    "publishedAgo": "published 296 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5323,7 +5327,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.16.3",
     "newVersion": "2.16.4",
     "releaseDate": "2026-02-02",
-    "publishedAgo": "published 303 days ago",
+    "publishedAgo": "published 304 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5653,7 +5657,7 @@ export const packageRoutes = {
     "packageName": "next",
     "description": "React framework",
     "route": "/package/next",
-    "latestReleaseRoute": "/package/next/16.4.6",
+    "latestReleaseRoute": "/package/next/16.5.0",
     "areaSlug": "core-frameworks",
     "areaLabel": "Frameworks and Core UI"
   },
@@ -5661,7 +5665,7 @@ export const packageRoutes = {
     "packageName": "vue",
     "description": "Progressive JavaScript framework",
     "route": "/package/vue",
-    "latestReleaseRoute": "/package/vue/3.5.46",
+    "latestReleaseRoute": "/package/vue/3.5.47",
     "areaSlug": "core-frameworks",
     "areaLabel": "Frameworks and Core UI"
   },
@@ -5669,7 +5673,7 @@ export const packageRoutes = {
     "packageName": "svelte",
     "description": "Compiler-based UI framework",
     "route": "/package/svelte",
-    "latestReleaseRoute": "/package/svelte/5.59.2",
+    "latestReleaseRoute": "/package/svelte/5.60.0",
     "areaSlug": "core-frameworks",
     "areaLabel": "Frameworks and Core UI"
   },
@@ -5789,7 +5793,7 @@ export const packageRoutes = {
     "packageName": "@babel/core",
     "description": "JavaScript compiler core",
     "route": "/package/babel-core",
-    "latestReleaseRoute": "/package/babel-core/8.1.4",
+    "latestReleaseRoute": "/package/babel-core/8.1.5",
     "areaSlug": "build-tooling",
     "areaLabel": "Build Tooling"
   },
@@ -5797,7 +5801,7 @@ export const packageRoutes = {
     "packageName": "@babel/preset-env",
     "description": "Babel environment preset",
     "route": "/package/babel-preset-env",
-    "latestReleaseRoute": "/package/babel-preset-env/8.1.4",
+    "latestReleaseRoute": "/package/babel-preset-env/8.1.5",
     "areaSlug": "build-tooling",
     "areaLabel": "Build Tooling"
   },
@@ -5805,7 +5809,7 @@ export const packageRoutes = {
     "packageName": "@babel/preset-react",
     "description": "Babel React preset",
     "route": "/package/babel-preset-react",
-    "latestReleaseRoute": "/package/babel-preset-react/8.0.1",
+    "latestReleaseRoute": "/package/babel-preset-react/8.1.5",
     "areaSlug": "build-tooling",
     "areaLabel": "Build Tooling"
   },
@@ -5837,7 +5841,7 @@ export const packageRoutes = {
     "packageName": "prettier",
     "description": "Code formatter",
     "route": "/package/prettier",
-    "latestReleaseRoute": "/package/prettier/3.10.1",
+    "latestReleaseRoute": "/package/prettier/3.10.2",
     "areaSlug": "typescript-quality",
     "areaLabel": "TypeScript and Code Quality"
   },
@@ -5925,7 +5929,7 @@ export const packageRoutes = {
     "packageName": "axios",
     "description": "HTTP client",
     "route": "/package/axios",
-    "latestReleaseRoute": "/package/axios/1.21.1",
+    "latestReleaseRoute": "/package/axios/1.22.0",
     "areaSlug": "routing-state-data",
     "areaLabel": "Routing, State, and Data"
   },
@@ -5941,7 +5945,7 @@ export const packageRoutes = {
     "packageName": "@apollo/client",
     "description": "GraphQL client",
     "route": "/package/apollo-client",
-    "latestReleaseRoute": "/package/apollo-client/4.3.8",
+    "latestReleaseRoute": "/package/apollo-client/4.3.9",
     "areaSlug": "routing-state-data",
     "areaLabel": "Routing, State, and Data"
   },
@@ -6029,7 +6033,7 @@ export const packageRoutes = {
     "packageName": "@storybook/react",
     "description": "React component workshop",
     "route": "/package/storybook-react",
-    "latestReleaseRoute": "/package/storybook-react/11.0.0",
+    "latestReleaseRoute": "/package/storybook-react/11.0.2",
     "areaSlug": "testing-storybook",
     "areaLabel": "Testing and Storybook"
   },
@@ -6037,7 +6041,7 @@ export const packageRoutes = {
     "packageName": "storybook",
     "description": "Component documentation",
     "route": "/package/storybook",
-    "latestReleaseRoute": "/package/storybook/11.0.0",
+    "latestReleaseRoute": "/package/storybook/11.0.2",
     "areaSlug": "testing-storybook",
     "areaLabel": "Testing and Storybook"
   },
@@ -6189,7 +6193,7 @@ export const packageRoutes = {
     "packageName": "lucide-react",
     "description": "React icon library",
     "route": "/package/lucide-react",
-    "latestReleaseRoute": "/package/lucide-react/1.86.0",
+    "latestReleaseRoute": "/package/lucide-react/1.87.0",
     "areaSlug": "css-ui",
     "areaLabel": "CSS and UI Libraries"
   },
@@ -6269,7 +6273,7 @@ export const packageRoutes = {
     "packageName": "pnpm",
     "description": "Package manager",
     "route": "/package/pnpm",
-    "latestReleaseRoute": "/package/pnpm/12.25.1",
+    "latestReleaseRoute": "/package/pnpm/12.26.0",
     "areaSlug": "utilities-runtime",
     "areaLabel": "JavaScript Utilities and Runtime"
   },
@@ -6334,7 +6338,7 @@ export const categoryRoutes = {
         "packageName": "next",
         "description": "React framework",
         "route": "/package/next",
-        "latestReleaseRoute": "/package/next/16.4.6",
+        "latestReleaseRoute": "/package/next/16.5.0",
         "areaSlug": "core-frameworks",
         "areaLabel": "Frameworks and Core UI"
       },
@@ -6374,7 +6378,7 @@ export const categoryRoutes = {
         "packageName": "svelte",
         "description": "Compiler-based UI framework",
         "route": "/package/svelte",
-        "latestReleaseRoute": "/package/svelte/5.59.2",
+        "latestReleaseRoute": "/package/svelte/5.60.0",
         "areaSlug": "core-frameworks",
         "areaLabel": "Frameworks and Core UI"
       },
@@ -6382,7 +6386,7 @@ export const categoryRoutes = {
         "packageName": "vue",
         "description": "Progressive JavaScript framework",
         "route": "/package/vue",
-        "latestReleaseRoute": "/package/vue/3.5.46",
+        "latestReleaseRoute": "/package/vue/3.5.47",
         "areaSlug": "core-frameworks",
         "areaLabel": "Frameworks and Core UI"
       }
@@ -6399,7 +6403,7 @@ export const categoryRoutes = {
         "packageName": "@babel/core",
         "description": "JavaScript compiler core",
         "route": "/package/babel-core",
-        "latestReleaseRoute": "/package/babel-core/8.1.4",
+        "latestReleaseRoute": "/package/babel-core/8.1.5",
         "areaSlug": "build-tooling",
         "areaLabel": "Build Tooling"
       },
@@ -6407,7 +6411,7 @@ export const categoryRoutes = {
         "packageName": "@babel/preset-env",
         "description": "Babel environment preset",
         "route": "/package/babel-preset-env",
-        "latestReleaseRoute": "/package/babel-preset-env/8.1.4",
+        "latestReleaseRoute": "/package/babel-preset-env/8.1.5",
         "areaSlug": "build-tooling",
         "areaLabel": "Build Tooling"
       },
@@ -6415,7 +6419,7 @@ export const categoryRoutes = {
         "packageName": "@babel/preset-react",
         "description": "Babel React preset",
         "route": "/package/babel-preset-react",
-        "latestReleaseRoute": "/package/babel-preset-react/8.0.1",
+        "latestReleaseRoute": "/package/babel-preset-react/8.1.5",
         "areaSlug": "build-tooling",
         "areaLabel": "Build Tooling"
       },
@@ -6544,7 +6548,7 @@ export const categoryRoutes = {
         "packageName": "prettier",
         "description": "Code formatter",
         "route": "/package/prettier",
-        "latestReleaseRoute": "/package/prettier/3.10.1",
+        "latestReleaseRoute": "/package/prettier/3.10.2",
         "areaSlug": "typescript-quality",
         "areaLabel": "TypeScript and Code Quality"
       },
@@ -6569,7 +6573,7 @@ export const categoryRoutes = {
         "packageName": "@apollo/client",
         "description": "GraphQL client",
         "route": "/package/apollo-client",
-        "latestReleaseRoute": "/package/apollo-client/4.3.8",
+        "latestReleaseRoute": "/package/apollo-client/4.3.9",
         "areaSlug": "routing-state-data",
         "areaLabel": "Routing, State, and Data"
       },
@@ -6593,7 +6597,7 @@ export const categoryRoutes = {
         "packageName": "axios",
         "description": "HTTP client",
         "route": "/package/axios",
-        "latestReleaseRoute": "/package/axios/1.21.1",
+        "latestReleaseRoute": "/package/axios/1.22.0",
         "areaSlug": "routing-state-data",
         "areaLabel": "Routing, State, and Data"
       },
@@ -6707,7 +6711,7 @@ export const categoryRoutes = {
         "packageName": "@storybook/react",
         "description": "React component workshop",
         "route": "/package/storybook-react",
-        "latestReleaseRoute": "/package/storybook-react/11.0.0",
+        "latestReleaseRoute": "/package/storybook-react/11.0.2",
         "areaSlug": "testing-storybook",
         "areaLabel": "Testing and Storybook"
       },
@@ -6771,7 +6775,7 @@ export const categoryRoutes = {
         "packageName": "storybook",
         "description": "Component documentation",
         "route": "/package/storybook",
-        "latestReleaseRoute": "/package/storybook/11.0.0",
+        "latestReleaseRoute": "/package/storybook/11.0.2",
         "areaSlug": "testing-storybook",
         "areaLabel": "Testing and Storybook"
       },
@@ -6884,7 +6888,7 @@ export const categoryRoutes = {
         "packageName": "lucide-react",
         "description": "React icon library",
         "route": "/package/lucide-react",
-        "latestReleaseRoute": "/package/lucide-react/1.86.0",
+        "latestReleaseRoute": "/package/lucide-react/1.87.0",
         "areaSlug": "css-ui",
         "areaLabel": "CSS and UI Libraries"
       },
@@ -6989,7 +6993,7 @@ export const categoryRoutes = {
         "packageName": "pnpm",
         "description": "Package manager",
         "route": "/package/pnpm",
-        "latestReleaseRoute": "/package/pnpm/12.25.1",
+        "latestReleaseRoute": "/package/pnpm/12.26.0",
         "areaSlug": "utilities-runtime",
         "areaLabel": "JavaScript Utilities and Runtime"
       },
@@ -7054,7 +7058,7 @@ export const seoRoutes: Record<string, SeoRoute> = {
   "/weekly/2026-w49": {
     "path": "/weekly/2026-w49",
     "title": "Week 49, 2026 frontend npm risk archive",
-    "description": "Nov 30 - Dec 6 archive for frontend npm dependency risk: 26 risky updates, 5 breaking releases, 1 security updates, OSV/CVE checks, and recommended actions."
+    "description": "Nov 30 - Dec 6 archive for frontend npm dependency risk: 28 risky updates, 3 breaking releases, 1 security updates, OSV/CVE checks, and recommended actions."
   },
   "/weekly/2026-w48": {
     "path": "/weekly/2026-w48",
@@ -7641,16 +7645,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "nuxt 4.7.1 npm verified vulnerability update",
     "description": "nuxt 4.7.1 frontend npm update risk: Critical OSV vulnerability signal found for this release. OSV: 4 OSV matches. CVE: CVE-2026-128075, CVE-2026-128071. Recommended action: Update recommended. Prioritize this package before..."
   },
-  "/package/storybook-react/11.0.0": {
-    "path": "/package/storybook-react/11.0.0",
-    "title": "@storybook/react 11.0.0 npm major version update",
-    "description": "@storybook/react 11.0.0 frontend npm update risk: Major version release detected. OSV: No OSV match. CVE: No CVE match. Recommended action: Review changes before updating. Test in staging before merging. GitHub release notes..."
-  },
-  "/package/storybook/11.0.0": {
-    "path": "/package/storybook/11.0.0",
-    "title": "storybook 11.0.0 npm major version update",
-    "description": "storybook 11.0.0 frontend npm update risk: Major version release detected. OSV: No OSV match. CVE: No CVE match. Recommended action: Review changes before updating. Test in staging before merging. GitHub release notes were..."
-  },
   "/package/testing-library-jest-dom/8.0.0": {
     "path": "/package/testing-library-jest-dom/8.0.0",
     "title": "@testing-library/jest-dom 8.0.0 npm major version update",
@@ -7666,10 +7660,35 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "typescript 7.0.2 npm major version update",
     "description": "typescript 7.0.2 frontend npm update risk: Major version release detected. OSV: No OSV match. CVE: No CVE match. Recommended action: Review changes before updating. Test in staging before merging. GitHub release notes were..."
   },
-  "/package/lucide-react/1.86.0": {
-    "path": "/package/lucide-react/1.86.0",
-    "title": "lucide-react 1.86.0 npm minor version update",
-    "description": "lucide-react 1.86.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release..."
+  "/package/lucide-react/1.87.0": {
+    "path": "/package/lucide-react/1.87.0",
+    "title": "lucide-react 1.87.0 npm minor version update",
+    "description": "lucide-react 1.87.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release..."
+  },
+  "/package/next/16.5.0": {
+    "path": "/package/next/16.5.0",
+    "title": "next 16.5.0 npm minor version update",
+    "description": "next 16.5.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance."
+  },
+  "/package/svelte/5.60.0": {
+    "path": "/package/svelte/5.60.0",
+    "title": "svelte 5.60.0 npm minor version update",
+    "description": "svelte 5.60.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release notes..."
+  },
+  "/package/babel-preset-react/8.1.5": {
+    "path": "/package/babel-preset-react/8.1.5",
+    "title": "@babel/preset-react 8.1.5 npm minor version update",
+    "description": "@babel/preset-react 8.1.5 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub..."
+  },
+  "/package/axios/1.22.0": {
+    "path": "/package/axios/1.22.0",
+    "title": "axios 1.22.0 npm minor version update",
+    "description": "axios 1.22.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release notes..."
+  },
+  "/package/pnpm/12.26.0": {
+    "path": "/package/pnpm/12.26.0",
+    "title": "pnpm 12.26.0 npm minor version update",
+    "description": "pnpm 12.26.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release notes..."
   },
   "/package/cypress/16.5.0": {
     "path": "/package/cypress/16.5.0",
@@ -7680,11 +7699,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "path": "/package/reduxjs-toolkit/2.16.0",
     "title": "@reduxjs/toolkit 2.16.0 npm minor version update",
     "description": "@reduxjs/toolkit 2.16.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub..."
-  },
-  "/package/babel-preset-env/8.1.4": {
-    "path": "/package/babel-preset-env/8.1.4",
-    "title": "@babel/preset-env 8.1.4 npm minor version update",
-    "description": "@babel/preset-env 8.1.4 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub..."
   },
   "/package/eslint/10.16.0": {
     "path": "/package/eslint/10.16.0",
@@ -7766,6 +7780,31 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "npm-run-all 4.1.5 npm release-note review update",
     "description": "npm-run-all 4.1.5 frontend npm update risk: Release notes mention security language, but no OSV or CVE match was found. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Confirm against OSV and CVE..."
   },
+  "/package/vue/3.5.47": {
+    "path": "/package/vue/3.5.47",
+    "title": "vue 3.5.47 npm patch version update",
+    "description": "vue 3.5.47 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/prettier/3.10.2": {
+    "path": "/package/prettier/3.10.2",
+    "title": "prettier 3.10.2 npm patch version update",
+    "description": "prettier 3.10.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/apollo-client/4.3.9": {
+    "path": "/package/apollo-client/4.3.9",
+    "title": "@apollo/client 4.3.9 npm patch version update",
+    "description": "@apollo/client 4.3.9 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/storybook-react/11.0.2": {
+    "path": "/package/storybook-react/11.0.2",
+    "title": "@storybook/react 11.0.2 npm patch version update",
+    "description": "@storybook/react 11.0.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/storybook/11.0.2": {
+    "path": "/package/storybook/11.0.2",
+    "title": "storybook 11.0.2 npm patch version update",
+    "description": "storybook 11.0.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
   "/package/vite/8.4.1": {
     "path": "/package/vite/8.4.1",
     "title": "vite 8.4.1 npm patch version update",
@@ -7780,6 +7819,16 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "path": "/package/vitejs-plugin-react/6.3.1",
     "title": "@vitejs/plugin-react 6.3.1 npm patch version update",
     "description": "@vitejs/plugin-react 6.3.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/babel-core/8.1.5": {
+    "path": "/package/babel-core/8.1.5",
+    "title": "@babel/core 8.1.5 npm patch version update",
+    "description": "@babel/core 8.1.5 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/babel-preset-env/8.1.5": {
+    "path": "/package/babel-preset-env/8.1.5",
+    "title": "@babel/preset-env 8.1.5 npm patch version update",
+    "description": "@babel/preset-env 8.1.5 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
   "/package/angular-core/22.3.2": {
     "path": "/package/angular-core/22.3.2",
@@ -7806,16 +7855,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "immer 11.2.14 npm patch version update",
     "description": "immer 11.2.14 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
-  "/package/pnpm/12.25.1": {
-    "path": "/package/pnpm/12.25.1",
-    "title": "pnpm 12.25.1 npm patch version update",
-    "description": "pnpm 12.25.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/babel-core/8.1.4": {
-    "path": "/package/babel-core/8.1.4",
-    "title": "@babel/core 8.1.4 npm patch version update",
-    "description": "@babel/core 8.1.4 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
   "/package/postcss/8.5.34": {
     "path": "/package/postcss/8.5.34",
     "title": "postcss 8.5.34 npm patch version update",
@@ -7835,11 +7874,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "path": "/package/msw/3.0.8",
     "title": "msw 3.0.8 npm patch version update",
     "description": "msw 3.0.8 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/svelte/5.59.2": {
-    "path": "/package/svelte/5.59.2",
-    "title": "svelte 5.59.2 npm patch version update",
-    "description": "svelte 5.59.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
   "/package/solid-js/2.0.4": {
     "path": "/package/solid-js/2.0.4",
@@ -7866,40 +7900,15 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "@tanstack/react-query 5.108.4 npm patch version update",
     "description": "@tanstack/react-query 5.108.4 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
-  "/package/vue/3.5.46": {
-    "path": "/package/vue/3.5.46",
-    "title": "vue 3.5.46 npm patch version update",
-    "description": "vue 3.5.46 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
   "/package/turbo/2.11.13": {
     "path": "/package/turbo/2.11.13",
     "title": "turbo 2.11.13 npm patch version update",
     "description": "turbo 2.11.13 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
-  "/package/prettier/3.10.1": {
-    "path": "/package/prettier/3.10.1",
-    "title": "prettier 3.10.1 npm patch version update",
-    "description": "prettier 3.10.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
   "/package/sass/1.108.2": {
     "path": "/package/sass/1.108.2",
     "title": "sass 1.108.2 npm patch version update",
     "description": "sass 1.108.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/next/16.4.6": {
-    "path": "/package/next/16.4.6",
-    "title": "next 16.4.6 npm patch version update",
-    "description": "next 16.4.6 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/axios/1.21.1": {
-    "path": "/package/axios/1.21.1",
-    "title": "axios 1.21.1 npm patch version update",
-    "description": "axios 1.21.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/apollo-client/4.3.8": {
-    "path": "/package/apollo-client/4.3.8",
-    "title": "@apollo/client 4.3.8 npm patch version update",
-    "description": "@apollo/client 4.3.8 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
   "/package/tailwindcss/4.3.5": {
     "path": "/package/tailwindcss/4.3.5",
@@ -7985,11 +7994,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "path": "/package/esbuild/0.28.2",
     "title": "esbuild 0.28.2 npm patch version update",
     "description": "esbuild 0.28.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/babel-preset-react/8.0.1": {
-    "path": "/package/babel-preset-react/8.0.1",
-    "title": "@babel/preset-react 8.0.1 npm patch version update",
-    "description": "@babel/preset-react 8.0.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
   "/package/remix-run-react/2.17.5": {
     "path": "/package/remix-run-react/2.17.5",
