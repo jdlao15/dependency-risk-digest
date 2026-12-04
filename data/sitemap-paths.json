@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:54:49.324Z",
+  "generatedAt": "2026-12-04T21:30:16.237Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -49,7 +49,7 @@
     "/package/formik",
     "/package/formik/2.4.9",
     "/package/framer-motion",
-    "/package/framer-motion/14.14.0",
+    "/package/framer-motion/15.0.1",
     "/package/gatsby",
     "/package/gatsby/5.16.1",
     "/package/graphql",
@@ -111,7 +111,7 @@
     "/package/remix-run-react",
     "/package/remix-run-react/2.17.5",
     "/package/rollup",
-    "/package/rollup/4.69.3",
+    "/package/rollup/4.70.0",
     "/package/sass",
     "/package/sass/1.108.2",
     "/package/semver",
@@ -125,7 +125,7 @@
     "/package/styled-components",
     "/package/styled-components/6.7.0",
     "/package/svelte",
-    "/package/svelte/5.60.0",
+    "/package/svelte/5.60.2",
     "/package/swc-core",
     "/package/swc-core/1.16.22",
     "/package/swr",
