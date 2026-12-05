@@ -45,19 +45,19 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
-        "packageName": "rollup",
-        "route": "/package/rollup/4.70.0",
+        "packageName": "lucide-react",
+        "route": "/package/lucide-react/1.88.0",
         "risk": "review",
-        "newVersion": "4.70.0",
+        "newVersion": "1.88.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.87.0",
+        "packageName": "rollup",
+        "route": "/package/rollup/4.70.0",
         "risk": "review",
-        "newVersion": "1.87.0",
+        "newVersion": "4.70.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -82,7 +82,7 @@
       }
     ],
     "route": "/weekly/2026-w49",
-    "generatedAt": "2026-12-04T21:30:16.237Z"
+    "generatedAt": "2026-12-05T21:19:11.925Z"
   },
   {
     "week": "Week 48, 2026",
