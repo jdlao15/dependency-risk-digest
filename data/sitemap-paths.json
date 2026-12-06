@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:19:11.925Z",
+  "generatedAt": "2026-12-06T21:20:03.958Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -100,7 +100,7 @@
     "/package/react-dom",
     "/package/react-dom/19.3.1",
     "/package/react-hook-form",
-    "/package/react-hook-form/7.92.0",
+    "/package/react-hook-form/7.93.0",
     "/package/react-router-dom",
     "/package/react-router-dom/7.18.7",
     "/package/react/19.3.1",
@@ -117,7 +117,7 @@
     "/package/semver",
     "/package/semver/7.8.6",
     "/package/solid-js",
-    "/package/solid-js/2.0.4",
+    "/package/solid-js/2.0.5",
     "/package/storybook",
     "/package/storybook-react",
     "/package/storybook-react/11.0.2",
@@ -135,7 +135,7 @@
     "/package/tailwindcss",
     "/package/tailwindcss/4.3.5",
     "/package/tanstack-react-query",
-    "/package/tanstack-react-query/5.108.5",
+    "/package/tanstack-react-query/5.108.6",
     "/package/testing-library-jest-dom",
     "/package/testing-library-jest-dom/8.0.0",
     "/package/testing-library-react",
@@ -143,7 +143,7 @@
     "/package/tsup",
     "/package/tsup/9.0.0",
     "/package/turbo",
-    "/package/turbo/2.11.13",
+    "/package/turbo/2.11.14",
     "/package/types-react",
     "/package/types-react-dom",
     "/package/types-react-dom/19.3.0",
@@ -205,6 +205,7 @@
     "/weekly/2026-w46",
     "/weekly/2026-w47",
     "/weekly/2026-w48",
-    "/weekly/2026-w49"
+    "/weekly/2026-w49",
+    "/weekly/2026-w50"
   ]
 }
