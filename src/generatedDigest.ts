@@ -1,24 +1,24 @@
 import type { ReleaseItem, SeoRoute, WeeklyDigest } from "./types";
 
-export const generatedAt = "2026-12-09T00:08:18.386Z";
+export const generatedAt = "2026-12-10T04:15:49.850Z";
 export const generationFailures = [];
 export const weeklyDigest: WeeklyDigest = {
   "week": "Week 50, 2026",
   "dateRange": "Dec 7 - Dec 13",
-  "risky": 25,
+  "risky": 26,
   "breaking": 3,
   "security": 1,
-  "safe": 57,
+  "safe": 56,
   "total": 82
 };
 export const digestArchive: WeeklyDigest[] = [
   {
     "week": "Week 50, 2026",
     "dateRange": "Dec 7 - Dec 13",
-    "risky": 25,
+    "risky": 26,
     "breaking": 3,
     "security": 1,
-    "safe": 57,
+    "safe": 56,
     "total": 82,
     "topSignals": [
       {
@@ -58,6 +58,24 @@ export const digestArchive: WeeklyDigest[] = [
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
+        "packageName": "ky",
+        "route": "/package/ky/2.3.0",
+        "risk": "review",
+        "newVersion": "2.3.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "ws",
+        "route": "/package/ws/8.23.2",
+        "risk": "review",
+        "newVersion": "8.23.2",
+        "reason": "Release notes mention security language, but no OSV or CVE match was found.",
+        "recommendedAction": "Review if used. Confirm against OSV and CVE before treating this as a security fix.",
+        "whyThisMatters": "Security wording in release notes is an unverified signal until an OSV advisory or CVE confirms it."
+      },
+      {
         "packageName": "sass",
         "route": "/package/sass/1.109.0",
         "risk": "review",
@@ -74,28 +92,10 @@ export const digestArchive: WeeklyDigest[] = [
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "@typescript-eslint/parser",
-        "route": "/package/typescript-eslint-parser/8.75.0",
-        "risk": "review",
-        "newVersion": "8.75.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "@typescript-eslint/eslint-plugin",
-        "route": "/package/typescript-eslint-eslint-plugin/8.75.0",
-        "risk": "review",
-        "newVersion": "8.75.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w50",
-    "generatedAt": "2026-12-09T00:08:18.386Z"
+    "generatedAt": "2026-12-10T04:15:49.850Z"
   },
   {
     "week": "Week 49, 2026",
@@ -2402,7 +2402,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.7.0",
     "newVersion": "4.7.1",
     "releaseDate": "2026-11-30",
-    "publishedAgo": "published 8 days ago",
+    "publishedAgo": "published 9 days ago",
     "isRecent": true,
     "risk": "critical",
     "category": "Verified vulnerability",
@@ -2447,7 +2447,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.0.1",
     "newVersion": "8.0.0",
     "releaseDate": "2026-11-19",
-    "publishedAgo": "published 19 days ago",
+    "publishedAgo": "published 21 days ago",
     "isRecent": true,
     "risk": "breaking",
     "category": "Major version",
@@ -2488,7 +2488,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.5.1",
     "newVersion": "9.0.0",
     "releaseDate": "2026-10-14",
-    "publishedAgo": "published 55 days ago",
+    "publishedAgo": "published 56 days ago",
     "isRecent": false,
     "risk": "breaking",
     "category": "Major version",
@@ -2529,7 +2529,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.0.3",
     "newVersion": "7.0.2",
     "releaseDate": "2026-07-08",
-    "publishedAgo": "published 153 days ago",
+    "publishedAgo": "published 154 days ago",
     "isRecent": false,
     "risk": "breaking",
     "category": "Major version",
@@ -2563,6 +2563,88 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
+    "id": "ky-2-3-0",
+    "packageName": "ky",
+    "packageSlug": "ky",
+    "description": "Fetch client",
+    "oldVersion": "2.2.0",
+    "newVersion": "2.3.0",
+    "releaseDate": "2026-12-09",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Minor version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Minor version release detected with no OSV match.",
+    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+    "whatChanged": "GitHub release note found: v2.3.0.",
+    "githubReleaseTitle": "v2.3.0",
+    "githubReleaseUrl": "https://github.com/sindresorhus/ky/releases/tag/v2.3.0",
+    "githubReleaseTag": "v2.3.0",
+    "githubReleasePublishedAt": "2026-12-09T19:48:13Z",
+    "releaseNotesExcerpt": "Fix compatibility with environments that subclass the global Request, such as @hono/node-server (#888) 7b7dab8 Fix aborts not interrupting body reads from hooks and custom fetch implementations e75f7fc Fix: Respect aborts and totalTimeout in throwHttpErrors callbacks e75f7fc Fix ",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/ky/2.3.0",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/ky"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/sindresorhus/ky"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/sindresorhus/ky/releases/tag/v2.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ws-8-23-2",
+    "packageName": "ws",
+    "packageSlug": "ws",
+    "description": "WebSocket implementation",
+    "oldVersion": "8.23.1",
+    "newVersion": "8.23.2",
+    "releaseDate": "2026-12-09",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "review",
+    "category": "Release-note review",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Release notes mention security language, but no OSV or CVE match was found.",
+    "whyThisMatters": "Security wording in release notes is an unverified signal until an OSV advisory or CVE confirms it.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "Review if used. Confirm against OSV and CVE before treating this as a security fix.",
+    "whatChanged": "GitHub release note found: 8.23.2.",
+    "githubReleaseTitle": "8.23.2",
+    "githubReleaseUrl": "https://github.com/websockets/ws/releases/tag/8.23.2",
+    "githubReleaseTag": "8.23.2",
+    "githubReleasePublishedAt": "2026-12-09T20:36:28Z",
+    "releaseNotesExcerpt": "Bug fixes Fixed a remote memory exhaustion DoS vulnerability (31df89f3). See [GHSA-rx28-c24h-x234][] for the details. Fixed a remote DoS vulnerability caused by an uncaught exception (3f52e49b). See [GHSA-w7p6-25gg-jppr][] for the details. [GHSA-rx28-c24h-x234]: https://github.co",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/ws/8.23.2",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/ws"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/websockets/ws"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/websockets/ws/releases/tag/8.23.2"
+      }
+    ]
+  },
+  {
     "id": "sass-1-109-0",
     "packageName": "sass",
     "packageSlug": "sass",
@@ -2570,7 +2652,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.108.2",
     "newVersion": "1.109.0",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2611,7 +2693,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.88.0",
     "newVersion": "1.89.0",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2652,7 +2734,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.74.0",
     "newVersion": "8.75.0",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2693,7 +2775,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.74.0",
     "newVersion": "8.75.0",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2734,7 +2816,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "12.27.0",
     "newVersion": "12.28.0",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Release-note review",
@@ -2775,7 +2857,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.92.0",
     "newVersion": "7.93.0",
     "releaseDate": "2026-12-05",
-    "publishedAgo": "published 3 days ago",
+    "publishedAgo": "published 4 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2816,7 +2898,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.0.1",
     "newVersion": "8.1.5",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2857,7 +2939,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.21.1",
     "newVersion": "1.22.0",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2898,7 +2980,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.15.0",
     "newVersion": "2.16.0",
     "releaseDate": "2026-11-29",
-    "publishedAgo": "published 9 days ago",
+    "publishedAgo": "published 10 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2939,7 +3021,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "10.15.0",
     "newVersion": "10.16.0",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 11 days ago",
+    "publishedAgo": "published 12 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -2980,7 +3062,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.6.0",
     "newVersion": "6.7.0",
     "releaseDate": "2026-11-24",
-    "publishedAgo": "published 14 days ago",
+    "publishedAgo": "published 15 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3021,7 +3103,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "9.5.0",
     "newVersion": "9.6.0",
     "releaseDate": "2026-11-23",
-    "publishedAgo": "published 15 days ago",
+    "publishedAgo": "published 16 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3062,7 +3144,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.112.2",
     "newVersion": "5.113.0",
     "releaseDate": "2026-11-19",
-    "publishedAgo": "published 19 days ago",
+    "publishedAgo": "published 20 days ago",
     "isRecent": true,
     "risk": "review",
     "category": "Minor version",
@@ -3103,7 +3185,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.0.16",
     "newVersion": "5.1.0",
     "releaseDate": "2026-11-06",
-    "publishedAgo": "published 32 days ago",
+    "publishedAgo": "published 33 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3144,7 +3226,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "17.0.2",
     "newVersion": "17.1.0",
     "releaseDate": "2026-11-04",
-    "publishedAgo": "published 34 days ago",
+    "publishedAgo": "published 35 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3185,7 +3267,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.37.0",
     "newVersion": "3.38.0",
     "releaseDate": "2026-11-03",
-    "publishedAgo": "published 35 days ago",
+    "publishedAgo": "published 36 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3219,47 +3301,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "ky-2-2-0",
-    "packageName": "ky",
-    "packageSlug": "ky",
-    "description": "Fetch client",
-    "oldVersion": "2.1.0",
-    "newVersion": "2.2.0",
-    "releaseDate": "2026-10-09",
-    "publishedAgo": "published 60 days ago",
-    "isRecent": false,
-    "risk": "review",
-    "category": "Minor version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Minor version release detected with no OSV match.",
-    "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-    "whatChanged": "GitHub release note found: v2.2.0.",
-    "githubReleaseTitle": "v2.2.0",
-    "githubReleaseUrl": "https://github.com/sindresorhus/ky/releases/tag/v2.2.0",
-    "githubReleaseTag": "v2.2.0",
-    "githubReleasePublishedAt": "2026-10-09T06:31:45Z",
-    "releaseNotesExcerpt": "> [!NOTE] > In init hooks, options.headers now has lowercase names. Read and delete headers with lowercase names, for example delete options.headers.authorization. Improvements Add maxResponseSize option 0d59458 - Limits the response body size in bytes, counted after decompressio",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/ky/2.2.0",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/ky"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/sindresorhus/ky"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/sindresorhus/ky/releases/tag/v2.2.0"
-      }
-    ]
-  },
-  {
     "id": "types-react-dom-19-3-0",
     "packageName": "@types/react-dom",
     "packageSlug": "types-react-dom",
@@ -3267,7 +3308,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.2.7",
     "newVersion": "19.3.0",
     "releaseDate": "2026-09-09",
-    "publishedAgo": "published 90 days ago",
+    "publishedAgo": "published 91 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3304,7 +3345,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.3.0",
     "newVersion": "4.4.0",
     "releaseDate": "2026-05-29",
-    "publishedAgo": "published 193 days ago",
+    "publishedAgo": "published 194 days ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3345,7 +3386,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "11.13.5",
     "newVersion": "11.14.0",
     "releaseDate": "2024-12-09",
-    "publishedAgo": "published 1 year ago",
+    "publishedAgo": "published 2 years ago",
     "isRecent": false,
     "risk": "review",
     "category": "Minor version",
@@ -3420,6 +3461,88 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
+    "id": "angular-core-22-3-3",
+    "packageName": "@angular/core",
+    "packageSlug": "angular-core",
+    "description": "Angular framework core",
+    "oldVersion": "22.3.2",
+    "newVersion": "22.3.3",
+    "releaseDate": "2026-12-09",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: 22.3.3.",
+    "githubReleaseTitle": "22.3.3",
+    "githubReleaseUrl": "https://github.com/angular/angular/releases/tag/v22.3.3",
+    "githubReleaseTag": "v22.3.3",
+    "githubReleasePublishedAt": "2026-12-09T23:46:34Z",
+    "releaseNotesExcerpt": "common | Commit | Description | | -- | -- | | | ignore repeated calls to the onUrlChange cleanup function | compiler | Commit | Description | | -- | -- | | | avoid mutating references in JIT identifierName | compiler-cli | Commit | Description | | -- | -- | | | visit classes in p",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/angular-core/22.3.3",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/@angular/core"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/angular/angular"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/angular/angular/releases/tag/v22.3.3"
+      }
+    ]
+  },
+  {
+    "id": "rollup-4-70-2",
+    "packageName": "rollup",
+    "packageSlug": "rollup",
+    "description": "Module bundler",
+    "oldVersion": "4.70.1",
+    "newVersion": "4.70.2",
+    "releaseDate": "2026-12-09",
+    "publishedAgo": "published today",
+    "isRecent": true,
+    "risk": "low",
+    "category": "Patch version",
+    "osv": "No OSV match",
+    "cve": "No CVE match",
+    "reason": "Patch release with no OSV match.",
+    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+    "affectedAudience": "Frontend build pipelines, monorepos, and CI jobs.",
+    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+    "whatChanged": "GitHub release note found: v4.70.2.",
+    "githubReleaseTitle": "v4.70.2",
+    "githubReleaseUrl": "https://github.com/rollup/rollup/releases/tag/v4.70.2",
+    "githubReleaseTag": "v4.70.2",
+    "githubReleasePublishedAt": "2026-12-09T15:14:05Z",
+    "releaseNotesExcerpt": "4.70.2 _2026-12-09_ Bug Fixes Do not replace namespace member accesses with named imports for external namespaces that are reexported via an internal module (#6683) Ensure namespace objects keep dynamic default exports dynamic (#6723) Ensure the value of the export default declar",
+    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+    "route": "/package/rollup/4.70.2",
+    "sourceLinks": [
+      {
+        "label": "npm",
+        "href": "https://www.npmjs.com/package/rollup"
+      },
+      {
+        "label": "Repository",
+        "href": "https://github.com/rollup/rollup"
+      },
+      {
+        "label": "GitHub release",
+        "href": "https://github.com/rollup/rollup/releases/tag/v4.70.2"
+      }
+    ]
+  },
+  {
     "id": "vite-8-4-2",
     "packageName": "vite",
     "packageSlug": "vite",
@@ -3427,7 +3550,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.4.1",
     "newVersion": "8.4.2",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3461,47 +3584,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "rollup-4-70-1",
-    "packageName": "rollup",
-    "packageSlug": "rollup",
-    "description": "Module bundler",
-    "oldVersion": "4.70.0",
-    "newVersion": "4.70.1",
-    "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend build pipelines, monorepos, and CI jobs.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: v4.70.1.",
-    "githubReleaseTitle": "v4.70.1",
-    "githubReleaseUrl": "https://github.com/rollup/rollup/releases/tag/v4.70.1",
-    "githubReleaseTag": "v4.70.1",
-    "githubReleasePublishedAt": "2026-12-08T14:46:42Z",
-    "releaseNotesExcerpt": "4.70.1 _2026-12-08_ Bug Fixes Ensure that exported anonymous functions can still keep their names inferred from their declaration in exported SystemJS bindings (#6701) Pull Requests #6701: Preserve inferred names of anonymous functions and classes in SystemJS exports (@itisrmk, @",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/rollup/4.70.1",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/rollup"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/rollup/rollup"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/rollup/rollup/releases/tag/v4.70.1"
-      }
-    ]
-  },
-  {
     "id": "tanstack-react-query-5-108-7",
     "packageName": "@tanstack/react-query",
     "packageSlug": "tanstack-react-query",
@@ -3509,7 +3591,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.108.6",
     "newVersion": "5.108.7",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3550,7 +3632,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "16.5.0",
     "newVersion": "16.5.1",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3591,7 +3673,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.0.9",
     "newVersion": "3.0.10",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3632,7 +3714,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "15.0.1",
     "newVersion": "15.0.2",
     "releaseDate": "2026-12-08",
-    "publishedAgo": "published today",
+    "publishedAgo": "published 1 day ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3669,7 +3751,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "16.5.0",
     "newVersion": "16.5.1",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3706,7 +3788,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "11.0.2",
     "newVersion": "11.0.3",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3747,7 +3829,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "11.0.2",
     "newVersion": "11.0.3",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3788,7 +3870,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.3.3",
     "newVersion": "1.3.4",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3825,7 +3907,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.3.3",
     "newVersion": "1.3.4",
     "releaseDate": "2026-12-07",
-    "publishedAgo": "published 1 day ago",
+    "publishedAgo": "published 2 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3862,7 +3944,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.0.4",
     "newVersion": "2.0.5",
     "releaseDate": "2026-12-06",
-    "publishedAgo": "published 2 days ago",
+    "publishedAgo": "published 3 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3903,7 +3985,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.11.13",
     "newVersion": "2.11.14",
     "releaseDate": "2026-12-06",
-    "publishedAgo": "published 2 days ago",
+    "publishedAgo": "published 3 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3944,7 +4026,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.16.22",
     "newVersion": "1.16.30",
     "releaseDate": "2026-12-05",
-    "publishedAgo": "published 3 days ago",
+    "publishedAgo": "published 4 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -3985,7 +4067,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.60.1",
     "newVersion": "5.60.2",
     "releaseDate": "2026-12-04",
-    "publishedAgo": "published 4 days ago",
+    "publishedAgo": "published 6 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4026,7 +4108,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.5.46",
     "newVersion": "3.5.47",
     "releaseDate": "2026-12-03",
-    "publishedAgo": "published 5 days ago",
+    "publishedAgo": "published 6 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4067,7 +4149,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.10.1",
     "newVersion": "3.10.2",
     "releaseDate": "2026-12-03",
-    "publishedAgo": "published 5 days ago",
+    "publishedAgo": "published 6 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4108,7 +4190,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.3.8",
     "newVersion": "4.3.9",
     "releaseDate": "2026-12-03",
-    "publishedAgo": "published 5 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4149,7 +4231,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.3.0",
     "newVersion": "6.3.1",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4190,7 +4272,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.1.4",
     "newVersion": "8.1.5",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4231,7 +4313,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.1.4",
     "newVersion": "8.1.5",
     "releaseDate": "2026-12-02",
-    "publishedAgo": "published 6 days ago",
+    "publishedAgo": "published 7 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4265,47 +4347,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "angular-core-22-3-2",
-    "packageName": "@angular/core",
-    "packageSlug": "angular-core",
-    "description": "Angular framework core",
-    "oldVersion": "22.3.0",
-    "newVersion": "22.3.2",
-    "releaseDate": "2026-12-01",
-    "publishedAgo": "published 7 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: 22.3.2.",
-    "githubReleaseTitle": "22.3.2",
-    "githubReleaseUrl": "https://github.com/angular/angular/releases/tag/v22.3.2",
-    "githubReleaseTag": "v22.3.2",
-    "githubReleasePublishedAt": "2026-12-01T22:05:31Z",
-    "releaseNotesExcerpt": "animations | Commit | Description | | -- | -- | | | avoid closure over hostElement in createRenderer | common | Commit | Description | | -- | -- | | | normalize the exponent when rounding carries in exponential notation | | | preserve text fragments during same-path navigation | ",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/angular-core/22.3.2",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/@angular/core"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/angular/angular"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/angular/angular/releases/tag/v22.3.2"
-      }
-    ]
-  },
-  {
     "id": "astro-7-4-14",
     "packageName": "astro",
     "packageSlug": "astro",
@@ -4313,7 +4354,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.4.13",
     "newVersion": "7.4.14",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published 7 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4354,7 +4395,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.65.1",
     "newVersion": "1.65.2",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published 7 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4395,7 +4436,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "3.7.2",
     "newVersion": "3.7.3",
     "releaseDate": "2026-12-01",
-    "publishedAgo": "published 7 days ago",
+    "publishedAgo": "published 8 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4436,7 +4477,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "11.2.13",
     "newVersion": "11.2.14",
     "releaseDate": "2026-11-29",
-    "publishedAgo": "published 9 days ago",
+    "publishedAgo": "published 10 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4477,7 +4518,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "8.5.33",
     "newVersion": "8.5.34",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 11 days ago",
+    "publishedAgo": "published 12 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4518,7 +4559,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "10.7.0",
     "newVersion": "10.7.1",
     "releaseDate": "2026-11-27",
-    "publishedAgo": "published 11 days ago",
+    "publishedAgo": "published 12 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4552,47 +4593,6 @@ export const releases: ReleaseItem[] = [
     ]
   },
   {
-    "id": "ws-8-23-1",
-    "packageName": "ws",
-    "packageSlug": "ws",
-    "description": "WebSocket implementation",
-    "oldVersion": "8.23.0",
-    "newVersion": "8.23.1",
-    "releaseDate": "2026-11-27",
-    "publishedAgo": "published 11 days ago",
-    "isRecent": true,
-    "risk": "low",
-    "category": "Patch version",
-    "osv": "No OSV match",
-    "cve": "No CVE match",
-    "reason": "Patch release with no OSV match.",
-    "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-    "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-    "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-    "whatChanged": "GitHub release note found: 8.23.1.",
-    "githubReleaseTitle": "8.23.1",
-    "githubReleaseUrl": "https://github.com/websockets/ws/releases/tag/8.23.1",
-    "githubReleaseTag": "8.23.1",
-    "githubReleasePublishedAt": "2026-11-27T18:12:20Z",
-    "releaseNotesExcerpt": "Bug fixes Window bits values that do not conform to the RFC 7692 1*DIGIT ABNF rule are no longer accepted (#2355). SharedArrayBuffer and ArrayBuffer instances created in other realms are no longer masked in place (#2358). Errors thrown when a redirect request is created are now p",
-    "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-    "route": "/package/ws/8.23.1",
-    "sourceLinks": [
-      {
-        "label": "npm",
-        "href": "https://www.npmjs.com/package/ws"
-      },
-      {
-        "label": "Repository",
-        "href": "https://github.com/websockets/ws"
-      },
-      {
-        "label": "GitHub release",
-        "href": "https://github.com/websockets/ws/releases/tag/8.23.1"
-      }
-    ]
-  },
-  {
     "id": "types-react-19-3-3",
     "packageName": "@types/react",
     "packageSlug": "types-react",
@@ -4600,7 +4600,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.3.2",
     "newVersion": "19.3.3",
     "releaseDate": "2026-11-25",
-    "publishedAgo": "published 13 days ago",
+    "publishedAgo": "published 14 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4637,7 +4637,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.1.1",
     "newVersion": "5.1.2",
     "releaseDate": "2026-11-25",
-    "publishedAgo": "published 13 days ago",
+    "publishedAgo": "published 14 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4678,7 +4678,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.18.6",
     "newVersion": "7.18.7",
     "releaseDate": "2026-11-24",
-    "publishedAgo": "published 14 days ago",
+    "publishedAgo": "published 15 days ago",
     "isRecent": true,
     "risk": "low",
     "category": "Patch version",
@@ -4719,7 +4719,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.3.4",
     "newVersion": "4.3.5",
     "releaseDate": "2026-11-06",
-    "publishedAgo": "published 32 days ago",
+    "publishedAgo": "published 33 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4760,7 +4760,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "7.8.5",
     "newVersion": "7.8.6",
     "releaseDate": "2026-11-02",
-    "publishedAgo": "published 36 days ago",
+    "publishedAgo": "published 37 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4801,7 +4801,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "21.0.3",
     "newVersion": "21.0.4",
     "releaseDate": "2026-10-20",
-    "publishedAgo": "published 49 days ago",
+    "publishedAgo": "published 50 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4842,7 +4842,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.3.0",
     "newVersion": "19.3.1",
     "releaseDate": "2026-10-14",
-    "publishedAgo": "published 55 days ago",
+    "publishedAgo": "published 56 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4883,7 +4883,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "19.3.0",
     "newVersion": "19.3.1",
     "releaseDate": "2026-10-14",
-    "publishedAgo": "published 55 days ago",
+    "publishedAgo": "published 56 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4924,7 +4924,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.6.6",
     "newVersion": "4.6.7",
     "releaseDate": "2026-10-12",
-    "publishedAgo": "published 57 days ago",
+    "publishedAgo": "published 58 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -4965,7 +4965,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "14.0.2",
     "newVersion": "14.0.3",
     "releaseDate": "2026-10-10",
-    "publishedAgo": "published 59 days ago",
+    "publishedAgo": "published 61 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5006,7 +5006,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "6.0.1",
     "newVersion": "6.0.2",
     "releaseDate": "2026-10-05",
-    "publishedAgo": "published 64 days ago",
+    "publishedAgo": "published 65 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5047,7 +5047,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "30.5.1",
     "newVersion": "30.5.2",
     "releaseDate": "2026-09-18",
-    "publishedAgo": "published 81 days ago",
+    "publishedAgo": "published 82 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5088,7 +5088,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.9.0",
     "newVersion": "4.9.1",
     "releaseDate": "2026-09-02",
-    "publishedAgo": "published 97 days ago",
+    "publishedAgo": "published 98 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5129,7 +5129,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "16.3.2",
     "newVersion": "16.3.3",
     "releaseDate": "2026-08-27",
-    "publishedAgo": "published 103 days ago",
+    "publishedAgo": "published 104 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5170,7 +5170,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "1.11.22",
     "newVersion": "1.11.23",
     "releaseDate": "2026-08-17",
-    "publishedAgo": "published 113 days ago",
+    "publishedAgo": "published 114 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5211,7 +5211,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.5.0",
     "newVersion": "2.5.1",
     "releaseDate": "2026-08-12",
-    "publishedAgo": "published 118 days ago",
+    "publishedAgo": "published 119 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5252,7 +5252,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "0.28.1",
     "newVersion": "0.28.2",
     "releaseDate": "2026-08-08",
-    "publishedAgo": "published 122 days ago",
+    "publishedAgo": "published 123 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5293,7 +5293,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.17.4",
     "newVersion": "2.17.5",
     "releaseDate": "2026-06-01",
-    "publishedAgo": "published 190 days ago",
+    "publishedAgo": "published 191 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5330,7 +5330,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "4.18.0",
     "newVersion": "4.18.1",
     "releaseDate": "2026-04-01",
-    "publishedAgo": "published 251 days ago",
+    "publishedAgo": "published 252 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5371,7 +5371,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "5.16.0",
     "newVersion": "5.16.1",
     "releaseDate": "2026-02-10",
-    "publishedAgo": "published 301 days ago",
+    "publishedAgo": "published 302 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5412,7 +5412,7 @@ export const releases: ReleaseItem[] = [
     "oldVersion": "2.16.3",
     "newVersion": "2.16.4",
     "releaseDate": "2026-02-02",
-    "publishedAgo": "published 309 days ago",
+    "publishedAgo": "published 311 days ago",
     "isRecent": false,
     "risk": "low",
     "category": "Patch version",
@@ -5766,7 +5766,7 @@ export const packageRoutes = {
     "packageName": "@angular/core",
     "description": "Angular framework core",
     "route": "/package/angular-core",
-    "latestReleaseRoute": "/package/angular-core/22.3.2",
+    "latestReleaseRoute": "/package/angular-core/22.3.3",
     "areaSlug": "core-frameworks",
     "areaLabel": "Frameworks and Core UI"
   },
@@ -5830,7 +5830,7 @@ export const packageRoutes = {
     "packageName": "rollup",
     "description": "Module bundler",
     "route": "/package/rollup",
-    "latestReleaseRoute": "/package/rollup/4.70.1",
+    "latestReleaseRoute": "/package/rollup/4.70.2",
     "areaSlug": "build-tooling",
     "areaLabel": "Build Tooling"
   },
@@ -6022,7 +6022,7 @@ export const packageRoutes = {
     "packageName": "ky",
     "description": "Fetch client",
     "route": "/package/ky",
-    "latestReleaseRoute": "/package/ky/2.2.0",
+    "latestReleaseRoute": "/package/ky/2.3.0",
     "areaSlug": "routing-state-data",
     "areaLabel": "Routing, State, and Data"
   },
@@ -6334,7 +6334,7 @@ export const packageRoutes = {
     "packageName": "ws",
     "description": "WebSocket implementation",
     "route": "/package/ws",
-    "latestReleaseRoute": "/package/ws/8.23.1",
+    "latestReleaseRoute": "/package/ws/8.23.2",
     "areaSlug": "utilities-runtime",
     "areaLabel": "JavaScript Utilities and Runtime"
   },
@@ -6391,7 +6391,7 @@ export const categoryRoutes = {
         "packageName": "@angular/core",
         "description": "Angular framework core",
         "route": "/package/angular-core",
-        "latestReleaseRoute": "/package/angular-core/22.3.2",
+        "latestReleaseRoute": "/package/angular-core/22.3.3",
         "areaSlug": "core-frameworks",
         "areaLabel": "Frameworks and Core UI"
       },
@@ -6544,7 +6544,7 @@ export const categoryRoutes = {
         "packageName": "rollup",
         "description": "Module bundler",
         "route": "/package/rollup",
-        "latestReleaseRoute": "/package/rollup/4.70.1",
+        "latestReleaseRoute": "/package/rollup/4.70.2",
         "areaSlug": "build-tooling",
         "areaLabel": "Build Tooling"
       },
@@ -6706,7 +6706,7 @@ export const categoryRoutes = {
         "packageName": "ky",
         "description": "Fetch client",
         "route": "/package/ky",
-        "latestReleaseRoute": "/package/ky/2.2.0",
+        "latestReleaseRoute": "/package/ky/2.3.0",
         "areaSlug": "routing-state-data",
         "areaLabel": "Routing, State, and Data"
       },
@@ -7102,7 +7102,7 @@ export const categoryRoutes = {
         "packageName": "ws",
         "description": "WebSocket implementation",
         "route": "/package/ws",
-        "latestReleaseRoute": "/package/ws/8.23.1",
+        "latestReleaseRoute": "/package/ws/8.23.2",
         "areaSlug": "utilities-runtime",
         "areaLabel": "JavaScript Utilities and Runtime"
       }
@@ -7143,7 +7143,7 @@ export const seoRoutes: Record<string, SeoRoute> = {
   "/weekly/2026-w50": {
     "path": "/weekly/2026-w50",
     "title": "Week 50, 2026 frontend npm risk archive",
-    "description": "Dec 7 - Dec 13 archive for frontend npm dependency risk: 25 risky updates, 3 breaking releases, 1 security updates, OSV/CVE checks, and recommended actions."
+    "description": "Dec 7 - Dec 13 archive for frontend npm dependency risk: 26 risky updates, 3 breaking releases, 1 security updates, OSV/CVE checks, and recommended actions."
   },
   "/weekly/2026-w49": {
     "path": "/weekly/2026-w49",
@@ -7750,6 +7750,16 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "typescript 7.0.2 npm major version update",
     "description": "typescript 7.0.2 frontend npm update risk: Major version release detected. OSV: No OSV match. CVE: No CVE match. Recommended action: Review changes before updating. Test in staging before merging. GitHub release notes were..."
   },
+  "/package/ky/2.3.0": {
+    "path": "/package/ky/2.3.0",
+    "title": "ky 2.3.0 npm minor version update",
+    "description": "ky 2.3.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release notes were..."
+  },
+  "/package/ws/8.23.2": {
+    "path": "/package/ws/8.23.2",
+    "title": "ws 8.23.2 npm release-note review update",
+    "description": "ws 8.23.2 frontend npm update risk: Release notes mention security language, but no OSV or CVE match was found. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Confirm against OSV and CVE before..."
+  },
   "/package/sass/1.109.0": {
     "path": "/package/sass/1.109.0",
     "title": "sass 1.109.0 npm minor version update",
@@ -7830,11 +7840,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "@chakra-ui/react 3.38.0 npm minor version update",
     "description": "@chakra-ui/react 3.38.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub..."
   },
-  "/package/ky/2.2.0": {
-    "path": "/package/ky/2.2.0",
-    "title": "ky 2.2.0 npm minor version update",
-    "description": "ky 2.2.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release notes were..."
-  },
   "/package/types-react-dom/19.3.0": {
     "path": "/package/types-react-dom/19.3.0",
     "title": "@types/react-dom 19.3.0 npm minor version update",
@@ -7855,15 +7860,20 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "npm-run-all 4.1.5 npm release-note review update",
     "description": "npm-run-all 4.1.5 frontend npm update risk: Release notes mention security language, but no OSV or CVE match was found. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Confirm against OSV and CVE..."
   },
+  "/package/angular-core/22.3.3": {
+    "path": "/package/angular-core/22.3.3",
+    "title": "@angular/core 22.3.3 npm patch version update",
+    "description": "@angular/core 22.3.3 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
+  "/package/rollup/4.70.2": {
+    "path": "/package/rollup/4.70.2",
+    "title": "rollup 4.70.2 npm patch version update",
+    "description": "rollup 4.70.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+  },
   "/package/vite/8.4.2": {
     "path": "/package/vite/8.4.2",
     "title": "vite 8.4.2 npm patch version update",
     "description": "vite 8.4.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/rollup/4.70.1": {
-    "path": "/package/rollup/4.70.1",
-    "title": "rollup 4.70.1 npm patch version update",
-    "description": "rollup 4.70.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
   "/package/tanstack-react-query/5.108.7": {
     "path": "/package/tanstack-react-query/5.108.7",
@@ -7960,11 +7970,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "title": "@babel/preset-env 8.1.5 npm patch version update",
     "description": "@babel/preset-env 8.1.5 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
-  "/package/angular-core/22.3.2": {
-    "path": "/package/angular-core/22.3.2",
-    "title": "@angular/core 22.3.2 npm patch version update",
-    "description": "@angular/core 22.3.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
   "/package/astro/7.4.14": {
     "path": "/package/astro/7.4.14",
     "title": "astro 7.4.14 npm patch version update",
@@ -7994,11 +7999,6 @@ export const seoRoutes: Record<string, SeoRoute> = {
     "path": "/package/autoprefixer/10.7.1",
     "title": "autoprefixer 10.7.1 npm patch version update",
     "description": "autoprefixer 10.7.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-  },
-  "/package/ws/8.23.1": {
-    "path": "/package/ws/8.23.1",
-    "title": "ws 8.23.1 npm patch version update",
-    "description": "ws 8.23.1 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
   },
   "/package/types-react/19.3.3": {
     "path": "/package/types-react/19.3.3",
