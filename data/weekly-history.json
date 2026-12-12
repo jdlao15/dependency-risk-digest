@@ -2,10 +2,10 @@
   {
     "week": "Week 50, 2026",
     "dateRange": "Dec 7 - Dec 13",
-    "risky": 28,
+    "risky": 27,
     "breaking": 3,
     "security": 1,
-    "safe": 54,
+    "safe": 55,
     "total": 82,
     "topSignals": [
       {
@@ -46,18 +46,18 @@
       },
       {
         "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.90.0",
+        "route": "/package/lucide-react/1.91.0",
         "risk": "review",
-        "newVersion": "1.90.0",
+        "newVersion": "1.91.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "astro",
-        "route": "/package/astro/7.5.0",
+        "packageName": "eslint",
+        "route": "/package/eslint/10.17.0",
         "risk": "review",
-        "newVersion": "7.5.0",
+        "newVersion": "10.17.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -82,7 +82,7 @@
       }
     ],
     "route": "/weekly/2026-w50",
-    "generatedAt": "2026-12-11T06:38:25.866Z"
+    "generatedAt": "2026-12-12T06:35:20.832Z"
   },
   {
     "week": "Week 49, 2026",
