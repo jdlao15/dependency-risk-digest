@@ -1,5 +1,90 @@
 [
   {
+    "week": "Week 51, 2026",
+    "dateRange": "Dec 7 - Dec 13",
+    "risky": 28,
+    "breaking": 3,
+    "security": 1,
+    "safe": 54,
+    "total": 82,
+    "topSignals": [
+      {
+        "packageName": "nuxt",
+        "route": "/package/nuxt/4.7.1",
+        "risk": "critical",
+        "newVersion": "4.7.1",
+        "reason": "Critical OSV vulnerability signal found for this release.",
+        "recommendedAction": "Update recommended. Prioritize this package before routine maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Critical vulnerability signals can affect production applications or build systems with little warning."
+      },
+      {
+        "packageName": "@testing-library/jest-dom",
+        "route": "/package/testing-library-jest-dom/8.0.0",
+        "risk": "breaking",
+        "newVersion": "8.0.0",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
+      },
+      {
+        "packageName": "tsup",
+        "route": "/package/tsup/9.0.0",
+        "risk": "breaking",
+        "newVersion": "9.0.0",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
+      },
+      {
+        "packageName": "typescript",
+        "route": "/package/typescript/7.0.2",
+        "risk": "breaking",
+        "newVersion": "7.0.2",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
+      },
+      {
+        "packageName": "svelte",
+        "route": "/package/svelte/5.61.0",
+        "risk": "review",
+        "newVersion": "5.61.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "lucide-react",
+        "route": "/package/lucide-react/1.91.0",
+        "risk": "review",
+        "newVersion": "1.91.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "eslint",
+        "route": "/package/eslint/10.17.0",
+        "risk": "review",
+        "newVersion": "10.17.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "playwright",
+        "route": "/package/playwright/1.66.0",
+        "risk": "review",
+        "newVersion": "1.66.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      }
+    ],
+    "route": "/weekly/2026-w51",
+    "generatedAt": "2026-12-13T05:15:24.974Z"
+  },
+  {
     "week": "Week 50, 2026",
     "dateRange": "Dec 7 - Dec 13",
     "risky": 27,

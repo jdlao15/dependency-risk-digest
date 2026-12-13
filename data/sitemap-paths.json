@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:35:20.832Z",
+  "generatedAt": "2026-12-13T05:15:24.974Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -125,7 +125,7 @@
     "/package/styled-components",
     "/package/styled-components/6.7.0",
     "/package/svelte",
-    "/package/svelte/5.60.2",
+    "/package/svelte/5.61.0",
     "/package/swc-core",
     "/package/swc-core/1.16.30",
     "/package/swr",
@@ -206,6 +206,7 @@
     "/weekly/2026-w47",
     "/weekly/2026-w48",
     "/weekly/2026-w49",
-    "/weekly/2026-w50"
+    "/weekly/2026-w50",
+    "/weekly/2026-w51"
   ]
 }
