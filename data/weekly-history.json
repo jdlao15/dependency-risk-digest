@@ -1,11 +1,11 @@
 [
   {
     "week": "Week 51, 2026",
-    "dateRange": "Dec 7 - Dec 13",
-    "risky": 28,
+    "dateRange": "Dec 14 - Dec 20",
+    "risky": 29,
     "breaking": 3,
     "security": 1,
-    "safe": 54,
+    "safe": 53,
     "total": 82,
     "topSignals": [
       {
@@ -54,6 +54,15 @@
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
+        "packageName": "rollup",
+        "route": "/package/rollup/4.71.0",
+        "risk": "review",
+        "newVersion": "4.71.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
         "packageName": "lucide-react",
         "route": "/package/lucide-react/1.91.0",
         "risk": "review",
@@ -70,19 +79,10 @@
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "playwright",
-        "route": "/package/playwright/1.66.0",
-        "risk": "review",
-        "newVersion": "1.66.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w51",
-    "generatedAt": "2026-12-13T05:15:24.974Z"
+    "generatedAt": "2026-12-14T04:25:58.454Z"
   },
   {
     "week": "Week 50, 2026",
