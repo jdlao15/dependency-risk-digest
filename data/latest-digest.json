@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:37:56.768Z",
+  "generatedAt": "2026-12-16T21:48:05.137Z",
   "weeklyDigest": {
     "week": "Week 51, 2026",
     "dateRange": "Dec 14 - Dec 20",
@@ -56,6 +56,15 @@
           "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
         },
         {
+          "packageName": "@radix-ui/react-popover",
+          "route": "/package/radix-ui-react-popover/1.4.0",
+          "risk": "review",
+          "newVersion": "1.4.0",
+          "reason": "Minor version release detected with no OSV match.",
+          "recommendedAction": "Review if used. Batch with normal dependency maintenance.",
+          "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+        },
+        {
           "packageName": "lucide-react",
           "route": "/package/lucide-react/1.93.0",
           "risk": "review",
@@ -81,19 +90,10 @@
           "reason": "Minor version release detected with no OSV match.",
           "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
           "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-        },
-        {
-          "packageName": "@typescript-eslint/parser",
-          "route": "/package/typescript-eslint-parser/8.76.0",
-          "risk": "review",
-          "newVersion": "8.76.0",
-          "reason": "Minor version release detected with no OSV match.",
-          "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-          "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
         }
       ],
       "route": "/weekly/2026-w51",
-      "generatedAt": "2026-12-16T06:37:56.768Z"
+      "generatedAt": "2026-12-16T21:48:05.137Z"
     },
     {
       "week": "Week 50, 2026",
@@ -2485,7 +2485,7 @@
       "oldVersion": "4.7.0",
       "newVersion": "4.7.1",
       "releaseDate": "2026-11-30",
-      "publishedAgo": "published 15 days ago",
+      "publishedAgo": "published 16 days ago",
       "isRecent": true,
       "risk": "critical",
       "category": "Verified vulnerability",
@@ -2571,7 +2571,7 @@
       "oldVersion": "8.5.1",
       "newVersion": "9.0.0",
       "releaseDate": "2026-10-14",
-      "publishedAgo": "published 62 days ago",
+      "publishedAgo": "published 63 days ago",
       "isRecent": false,
       "risk": "breaking",
       "category": "Major version",
@@ -2612,7 +2612,7 @@
       "oldVersion": "6.0.3",
       "newVersion": "7.0.2",
       "releaseDate": "2026-07-08",
-      "publishedAgo": "published 160 days ago",
+      "publishedAgo": "published 161 days ago",
       "isRecent": false,
       "risk": "breaking",
       "category": "Major version",
@@ -2642,6 +2642,43 @@
         {
           "label": "GitHub release",
           "href": "https://github.com/microsoft/TypeScript/releases/tag/v7.0.2"
+        }
+      ]
+    },
+    {
+      "id": "radix-ui-react-popover-1-4-0",
+      "packageName": "@radix-ui/react-popover",
+      "packageSlug": "radix-ui-react-popover",
+      "description": "Accessible popover primitive",
+      "oldVersion": "1.3.4",
+      "newVersion": "1.4.0",
+      "releaseDate": "2026-12-16",
+      "publishedAgo": "published today",
+      "isRecent": true,
+      "risk": "review",
+      "category": "Minor version",
+      "osv": "No OSV match",
+      "cve": "No CVE match",
+      "reason": "Minor version release detected with no OSV match.",
+      "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior.",
+      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
+      "recommendedAction": "Review if used. Batch with normal dependency maintenance.",
+      "whatChanged": "Minor @radix-ui/react-popover 1.4.0 release detected; review if used in production paths.",
+      "githubReleaseTitle": "",
+      "githubReleaseUrl": "",
+      "githubReleaseTag": "",
+      "githubReleasePublishedAt": "",
+      "releaseNotesExcerpt": "",
+      "releaseNotesStatus": "No GitHub releases found for this repository.",
+      "route": "/package/radix-ui-react-popover/1.4.0",
+      "sourceLinks": [
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/@radix-ui/react-popover"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/radix-ui/primitives"
         }
       ]
     },
@@ -2694,7 +2731,7 @@
       "oldVersion": "7.5.1",
       "newVersion": "7.5.2",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "review",
       "category": "Release-note review",
@@ -2735,7 +2772,7 @@
       "oldVersion": "16.5.1",
       "newVersion": "16.6.0",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -2776,7 +2813,7 @@
       "oldVersion": "8.75.0",
       "newVersion": "8.76.0",
       "releaseDate": "2026-12-14",
-      "publishedAgo": "published 1 day ago",
+      "publishedAgo": "published 2 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -2817,7 +2854,7 @@
       "oldVersion": "8.75.0",
       "newVersion": "8.76.0",
       "releaseDate": "2026-12-14",
-      "publishedAgo": "published 1 day ago",
+      "publishedAgo": "published 2 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -2858,7 +2895,7 @@
       "oldVersion": "10.16.0",
       "newVersion": "10.17.0",
       "releaseDate": "2026-12-11",
-      "publishedAgo": "published 4 days ago",
+      "publishedAgo": "published 5 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -2899,7 +2936,7 @@
       "oldVersion": "1.65.2",
       "newVersion": "1.66.0",
       "releaseDate": "2026-12-10",
-      "publishedAgo": "published 5 days ago",
+      "publishedAgo": "published 6 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -2981,7 +3018,7 @@
       "oldVersion": "2.2.0",
       "newVersion": "2.3.0",
       "releaseDate": "2026-12-09",
-      "publishedAgo": "published 6 days ago",
+      "publishedAgo": "published 7 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3015,47 +3052,6 @@
       ]
     },
     {
-      "id": "ws-8-23-2",
-      "packageName": "ws",
-      "packageSlug": "ws",
-      "description": "WebSocket implementation",
-      "oldVersion": "8.23.1",
-      "newVersion": "8.23.2",
-      "releaseDate": "2026-12-09",
-      "publishedAgo": "published 6 days ago",
-      "isRecent": true,
-      "risk": "review",
-      "category": "Release-note review",
-      "osv": "No OSV match",
-      "cve": "No CVE match",
-      "reason": "Release notes mention security language, but no OSV or CVE match was found.",
-      "whyThisMatters": "Security wording in release notes is an unverified signal until an OSV advisory or CVE confirms it.",
-      "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-      "recommendedAction": "Review if used. Confirm against OSV and CVE before treating this as a security fix.",
-      "whatChanged": "GitHub release note found: 8.23.2.",
-      "githubReleaseTitle": "8.23.2",
-      "githubReleaseUrl": "https://github.com/websockets/ws/releases/tag/8.23.2",
-      "githubReleaseTag": "8.23.2",
-      "githubReleasePublishedAt": "2026-12-09T20:36:28Z",
-      "releaseNotesExcerpt": "Bug fixes Fixed a remote memory exhaustion DoS vulnerability (31df89f3). See [GHSA-rx28-c24h-x234][] for the details. Fixed a remote DoS vulnerability caused by an uncaught exception (3f52e49b). See [GHSA-w7p6-25gg-jppr][] for the details. [GHSA-rx28-c24h-x234]: https://github.co",
-      "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-      "route": "/package/ws/8.23.2",
-      "sourceLinks": [
-        {
-          "label": "npm",
-          "href": "https://www.npmjs.com/package/ws"
-        },
-        {
-          "label": "Repository",
-          "href": "https://github.com/websockets/ws"
-        },
-        {
-          "label": "GitHub release",
-          "href": "https://github.com/websockets/ws/releases/tag/8.23.2"
-        }
-      ]
-    },
-    {
       "id": "sass-1-109-0",
       "packageName": "sass",
       "packageSlug": "sass",
@@ -3063,7 +3059,7 @@
       "oldVersion": "1.108.2",
       "newVersion": "1.109.0",
       "releaseDate": "2026-12-08",
-      "publishedAgo": "published 7 days ago",
+      "publishedAgo": "published 8 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3145,7 +3141,7 @@
       "oldVersion": "8.0.1",
       "newVersion": "8.1.5",
       "releaseDate": "2026-12-02",
-      "publishedAgo": "published 13 days ago",
+      "publishedAgo": "published 14 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3186,7 +3182,7 @@
       "oldVersion": "1.21.1",
       "newVersion": "1.22.0",
       "releaseDate": "2026-12-02",
-      "publishedAgo": "published 13 days ago",
+      "publishedAgo": "published 14 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3268,7 +3264,7 @@
       "oldVersion": "6.6.0",
       "newVersion": "6.7.0",
       "releaseDate": "2026-11-24",
-      "publishedAgo": "published 21 days ago",
+      "publishedAgo": "published 22 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3309,7 +3305,7 @@
       "oldVersion": "9.5.0",
       "newVersion": "9.6.0",
       "releaseDate": "2026-11-23",
-      "publishedAgo": "published 22 days ago",
+      "publishedAgo": "published 23 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3350,7 +3346,7 @@
       "oldVersion": "5.112.2",
       "newVersion": "5.113.0",
       "releaseDate": "2026-11-19",
-      "publishedAgo": "published 26 days ago",
+      "publishedAgo": "published 27 days ago",
       "isRecent": true,
       "risk": "review",
       "category": "Minor version",
@@ -3391,7 +3387,7 @@
       "oldVersion": "5.0.16",
       "newVersion": "5.1.0",
       "releaseDate": "2026-11-06",
-      "publishedAgo": "published 39 days ago",
+      "publishedAgo": "published 40 days ago",
       "isRecent": false,
       "risk": "review",
       "category": "Minor version",
@@ -3432,7 +3428,7 @@
       "oldVersion": "17.0.2",
       "newVersion": "17.1.0",
       "releaseDate": "2026-11-04",
-      "publishedAgo": "published 41 days ago",
+      "publishedAgo": "published 42 days ago",
       "isRecent": false,
       "risk": "review",
       "category": "Minor version",
@@ -3473,7 +3469,7 @@
       "oldVersion": "3.37.0",
       "newVersion": "3.38.0",
       "releaseDate": "2026-11-03",
-      "publishedAgo": "published 42 days ago",
+      "publishedAgo": "published 43 days ago",
       "isRecent": false,
       "risk": "review",
       "category": "Minor version",
@@ -3514,7 +3510,7 @@
       "oldVersion": "19.2.7",
       "newVersion": "19.3.0",
       "releaseDate": "2026-09-09",
-      "publishedAgo": "published 97 days ago",
+      "publishedAgo": "published 98 days ago",
       "isRecent": false,
       "risk": "review",
       "category": "Minor version",
@@ -3708,6 +3704,207 @@
       ]
     },
     {
+      "id": "react-router-dom-7-18-8",
+      "packageName": "react-router-dom",
+      "packageSlug": "react-router-dom",
+      "description": "Declarative routing for React",
+      "oldVersion": "7.18.7",
+      "newVersion": "7.18.8",
+      "releaseDate": "2026-12-16",
+      "publishedAgo": "published today",
+      "isRecent": true,
+      "risk": "low",
+      "category": "Patch version",
+      "osv": "No OSV match",
+      "cve": "No CVE match",
+      "reason": "Patch release with no OSV match.",
+      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
+      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+      "whatChanged": "GitHub release note found: v7.18.8.",
+      "githubReleaseTitle": "v7.18.8",
+      "githubReleaseUrl": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.8",
+      "githubReleaseTag": "react-router@7.18.8",
+      "githubReleasePublishedAt": "2026-12-16T17:20:52Z",
+      "releaseNotesExcerpt": "See the changelog for release notes: https://github.com/remix-run/react-router/blob/v7/CHANGELOG.md#v7188",
+      "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+      "route": "/package/react-router-dom/7.18.8",
+      "sourceLinks": [
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/react-router-dom"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/remix-run/react-router"
+        },
+        {
+          "label": "GitHub release",
+          "href": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.8"
+        }
+      ]
+    },
+    {
+      "id": "storybook-react-11-0-7",
+      "packageName": "@storybook/react",
+      "packageSlug": "storybook-react",
+      "description": "React component workshop",
+      "oldVersion": "11.0.6",
+      "newVersion": "11.0.7",
+      "releaseDate": "2026-12-16",
+      "publishedAgo": "published today",
+      "isRecent": true,
+      "risk": "low",
+      "category": "Patch version",
+      "osv": "No OSV match",
+      "cve": "No CVE match",
+      "reason": "Patch release with no OSV match.",
+      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
+      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+      "whatChanged": "GitHub release note found: v11.0.7.",
+      "githubReleaseTitle": "v11.0.7",
+      "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.7",
+      "githubReleaseTag": "v11.0.7",
+      "githubReleasePublishedAt": "2026-12-16T15:48:27Z",
+      "releaseNotesExcerpt": "11.0.7 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! Core: Record setup, upgrades and start-up in storybook.lock - #38347, thanks @JReinhold! Core: Tell agents not to write storybook.lock with a script - #38353, thanks @JReinh",
+      "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+      "route": "/package/storybook-react/11.0.7",
+      "sourceLinks": [
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/@storybook/react"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/storybookjs/storybook"
+        },
+        {
+          "label": "GitHub release",
+          "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.7"
+        }
+      ]
+    },
+    {
+      "id": "storybook-11-0-7",
+      "packageName": "storybook",
+      "packageSlug": "storybook",
+      "description": "Component documentation",
+      "oldVersion": "11.0.6",
+      "newVersion": "11.0.7",
+      "releaseDate": "2026-12-16",
+      "publishedAgo": "published today",
+      "isRecent": true,
+      "risk": "low",
+      "category": "Patch version",
+      "osv": "No OSV match",
+      "cve": "No CVE match",
+      "reason": "Patch release with no OSV match.",
+      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+      "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+      "whatChanged": "GitHub release note found: v11.0.7.",
+      "githubReleaseTitle": "v11.0.7",
+      "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.7",
+      "githubReleaseTag": "v11.0.7",
+      "githubReleasePublishedAt": "2026-12-16T15:48:27Z",
+      "releaseNotesExcerpt": "11.0.7 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! Core: Record setup, upgrades and start-up in storybook.lock - #38347, thanks @JReinhold! Core: Tell agents not to write storybook.lock with a script - #38353, thanks @JReinh",
+      "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
+      "route": "/package/storybook/11.0.7",
+      "sourceLinks": [
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/storybook"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/storybookjs/storybook"
+        },
+        {
+          "label": "GitHub release",
+          "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.7"
+        }
+      ]
+    },
+    {
+      "id": "radix-ui-react-dialog-1-3-5",
+      "packageName": "@radix-ui/react-dialog",
+      "packageSlug": "radix-ui-react-dialog",
+      "description": "Accessible dialog primitive",
+      "oldVersion": "1.3.4",
+      "newVersion": "1.3.5",
+      "releaseDate": "2026-12-16",
+      "publishedAgo": "published today",
+      "isRecent": true,
+      "risk": "low",
+      "category": "Patch version",
+      "osv": "No OSV match",
+      "cve": "No CVE match",
+      "reason": "Patch release with no OSV match.",
+      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
+      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+      "whatChanged": "Patch @radix-ui/react-dialog 1.3.5 release detected with no OSV match.",
+      "githubReleaseTitle": "",
+      "githubReleaseUrl": "",
+      "githubReleaseTag": "",
+      "githubReleasePublishedAt": "",
+      "releaseNotesExcerpt": "",
+      "releaseNotesStatus": "No GitHub releases found for this repository.",
+      "route": "/package/radix-ui-react-dialog/1.3.5",
+      "sourceLinks": [
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/@radix-ui/react-dialog"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/radix-ui/primitives"
+        }
+      ]
+    },
+    {
+      "id": "ws-8-23-3",
+      "packageName": "ws",
+      "packageSlug": "ws",
+      "description": "WebSocket implementation",
+      "oldVersion": "8.23.2",
+      "newVersion": "8.23.3",
+      "releaseDate": "2026-12-16",
+      "publishedAgo": "published today",
+      "isRecent": true,
+      "risk": "low",
+      "category": "Patch version",
+      "osv": "No OSV match",
+      "cve": "No CVE match",
+      "reason": "Patch release with no OSV match.",
+      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
+      "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
+      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
+      "whatChanged": "GitHub release note found: 8.23.3.",
+      "githubReleaseTitle": "8.23.3",
+      "githubReleaseUrl": "https://github.com/websockets/ws/releases/tag/8.23.3",
+      "githubReleaseTag": "8.23.3",
+      "githubReleasePublishedAt": "2026-12-16T10:41:44Z",
+      "releaseNotesExcerpt": "Bug fixes The Allow header in now sent with the 405 response (#2370). Invalid extension negotiation responses are no longer accepted (56d7ea9b). The opening handshake is now aborted if an intermediate response is received (32a3f0f8). The opening handshake is now aborted if more t",
+      "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
+      "route": "/package/ws/8.23.3",
+      "sourceLinks": [
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/ws"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/websockets/ws"
+        },
+        {
+          "label": "GitHub release",
+          "href": "https://github.com/websockets/ws/releases/tag/8.23.3"
+        }
+      ]
+    },
+    {
       "id": "next-16-5-2",
       "packageName": "next",
       "packageSlug": "next",
@@ -3715,7 +3912,7 @@
       "oldVersion": "16.5.1",
       "newVersion": "16.5.2",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -3752,7 +3949,7 @@
       "oldVersion": "5.61.0",
       "newVersion": "5.61.1",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -3793,7 +3990,7 @@
       "oldVersion": "8.4.3",
       "newVersion": "8.4.4",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -3834,7 +4031,7 @@
       "oldVersion": "4.71.0",
       "newVersion": "4.71.1",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -3875,7 +4072,7 @@
       "oldVersion": "8.1.7",
       "newVersion": "8.1.8",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -3916,7 +4113,7 @@
       "oldVersion": "1.16.30",
       "newVersion": "1.16.31",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -3946,88 +4143,6 @@
         {
           "label": "GitHub release",
           "href": "https://github.com/swc-project/swc/releases/tag/v1.16.31"
-        }
-      ]
-    },
-    {
-      "id": "storybook-react-11-0-6",
-      "packageName": "@storybook/react",
-      "packageSlug": "storybook-react",
-      "description": "React component workshop",
-      "oldVersion": "11.0.5",
-      "newVersion": "11.0.6",
-      "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
-      "isRecent": true,
-      "risk": "low",
-      "category": "Patch version",
-      "osv": "No OSV match",
-      "cve": "No CVE match",
-      "reason": "Patch release with no OSV match.",
-      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
-      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-      "whatChanged": "GitHub release note found: v11.0.6.",
-      "githubReleaseTitle": "v11.0.6",
-      "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.6",
-      "githubReleaseTag": "v11.0.6",
-      "githubReleasePublishedAt": "2026-12-15T10:14:34Z",
-      "releaseNotesExcerpt": "11.0.6 Addon MCP: Remove MCP Apps support - #38137, thanks @JReinhold! Addon Vitest: Drop React optimizeDeps entries for Preact projects - #38303, thanks @mia03ther! Addon-Vitest: Keep accessibility run results small enough to reach the browser - #37858, thanks @valentinpalkovic!",
-      "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-      "route": "/package/storybook-react/11.0.6",
-      "sourceLinks": [
-        {
-          "label": "npm",
-          "href": "https://www.npmjs.com/package/@storybook/react"
-        },
-        {
-          "label": "Repository",
-          "href": "https://github.com/storybookjs/storybook"
-        },
-        {
-          "label": "GitHub release",
-          "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.6"
-        }
-      ]
-    },
-    {
-      "id": "storybook-11-0-6",
-      "packageName": "storybook",
-      "packageSlug": "storybook",
-      "description": "Component documentation",
-      "oldVersion": "11.0.5",
-      "newVersion": "11.0.6",
-      "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
-      "isRecent": true,
-      "risk": "low",
-      "category": "Patch version",
-      "osv": "No OSV match",
-      "cve": "No CVE match",
-      "reason": "Patch release with no OSV match.",
-      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-      "affectedAudience": "Frontend projects that import this package directly or receive it through transitive dependencies.",
-      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-      "whatChanged": "GitHub release note found: v11.0.6.",
-      "githubReleaseTitle": "v11.0.6",
-      "githubReleaseUrl": "https://github.com/storybookjs/storybook/releases/tag/v11.0.6",
-      "githubReleaseTag": "v11.0.6",
-      "githubReleasePublishedAt": "2026-12-15T10:14:34Z",
-      "releaseNotesExcerpt": "11.0.6 Addon MCP: Remove MCP Apps support - #38137, thanks @JReinhold! Addon Vitest: Drop React optimizeDeps entries for Preact projects - #38303, thanks @mia03ther! Addon-Vitest: Keep accessibility run results small enough to reach the browser - #37858, thanks @valentinpalkovic!",
-      "releaseNotesStatus": "Matched GitHub release by exact npm version tag. Cached from an earlier generator run.",
-      "route": "/package/storybook/11.0.6",
-      "sourceLinks": [
-        {
-          "label": "npm",
-          "href": "https://www.npmjs.com/package/storybook"
-        },
-        {
-          "label": "Repository",
-          "href": "https://github.com/storybookjs/storybook"
-        },
-        {
-          "label": "GitHub release",
-          "href": "https://github.com/storybookjs/storybook/releases/tag/v11.0.6"
         }
       ]
     },
@@ -4080,7 +4195,7 @@
       "oldVersion": "15.0.2",
       "newVersion": "15.0.3",
       "releaseDate": "2026-12-15",
-      "publishedAgo": "published today",
+      "publishedAgo": "published 1 day ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4158,7 +4273,7 @@
       "oldVersion": "19.3.3",
       "newVersion": "19.3.4",
       "releaseDate": "2026-12-14",
-      "publishedAgo": "published 1 day ago",
+      "publishedAgo": "published 2 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4236,7 +4351,7 @@
       "oldVersion": "8.5.34",
       "newVersion": "8.5.35",
       "releaseDate": "2026-12-11",
-      "publishedAgo": "published 4 days ago",
+      "publishedAgo": "published 5 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4318,7 +4433,7 @@
       "oldVersion": "5.108.6",
       "newVersion": "5.108.7",
       "releaseDate": "2026-12-08",
-      "publishedAgo": "published 7 days ago",
+      "publishedAgo": "published 8 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4352,80 +4467,6 @@
       ]
     },
     {
-      "id": "radix-ui-react-dialog-1-3-4",
-      "packageName": "@radix-ui/react-dialog",
-      "packageSlug": "radix-ui-react-dialog",
-      "description": "Accessible dialog primitive",
-      "oldVersion": "1.3.3",
-      "newVersion": "1.3.4",
-      "releaseDate": "2026-12-07",
-      "publishedAgo": "published 8 days ago",
-      "isRecent": true,
-      "risk": "low",
-      "category": "Patch version",
-      "osv": "No OSV match",
-      "cve": "No CVE match",
-      "reason": "Patch release with no OSV match.",
-      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
-      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-      "whatChanged": "Patch @radix-ui/react-dialog 1.3.4 release detected with no OSV match.",
-      "githubReleaseTitle": "",
-      "githubReleaseUrl": "",
-      "githubReleaseTag": "",
-      "githubReleasePublishedAt": "",
-      "releaseNotesExcerpt": "",
-      "releaseNotesStatus": "No GitHub releases found for this repository.",
-      "route": "/package/radix-ui-react-dialog/1.3.4",
-      "sourceLinks": [
-        {
-          "label": "npm",
-          "href": "https://www.npmjs.com/package/@radix-ui/react-dialog"
-        },
-        {
-          "label": "Repository",
-          "href": "https://github.com/radix-ui/primitives"
-        }
-      ]
-    },
-    {
-      "id": "radix-ui-react-popover-1-3-4",
-      "packageName": "@radix-ui/react-popover",
-      "packageSlug": "radix-ui-react-popover",
-      "description": "Accessible popover primitive",
-      "oldVersion": "1.3.3",
-      "newVersion": "1.3.4",
-      "releaseDate": "2026-12-07",
-      "publishedAgo": "published 8 days ago",
-      "isRecent": true,
-      "risk": "low",
-      "category": "Patch version",
-      "osv": "No OSV match",
-      "cve": "No CVE match",
-      "reason": "Patch release with no OSV match.",
-      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
-      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-      "whatChanged": "Patch @radix-ui/react-popover 1.3.4 release detected with no OSV match.",
-      "githubReleaseTitle": "",
-      "githubReleaseUrl": "",
-      "githubReleaseTag": "",
-      "githubReleasePublishedAt": "",
-      "releaseNotesExcerpt": "",
-      "releaseNotesStatus": "No GitHub releases found for this repository.",
-      "route": "/package/radix-ui-react-popover/1.3.4",
-      "sourceLinks": [
-        {
-          "label": "npm",
-          "href": "https://www.npmjs.com/package/@radix-ui/react-popover"
-        },
-        {
-          "label": "Repository",
-          "href": "https://github.com/radix-ui/primitives"
-        }
-      ]
-    },
-    {
       "id": "solid-js-2-0-5",
       "packageName": "solid-js",
       "packageSlug": "solid-js",
@@ -4433,7 +4474,7 @@
       "oldVersion": "2.0.4",
       "newVersion": "2.0.5",
       "releaseDate": "2026-12-06",
-      "publishedAgo": "published 9 days ago",
+      "publishedAgo": "published 10 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4474,7 +4515,7 @@
       "oldVersion": "3.5.46",
       "newVersion": "3.5.47",
       "releaseDate": "2026-12-03",
-      "publishedAgo": "published 12 days ago",
+      "publishedAgo": "published 13 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4515,7 +4556,7 @@
       "oldVersion": "6.3.0",
       "newVersion": "6.3.1",
       "releaseDate": "2026-12-02",
-      "publishedAgo": "published 13 days ago",
+      "publishedAgo": "published 14 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4556,7 +4597,7 @@
       "oldVersion": "8.1.4",
       "newVersion": "8.1.5",
       "releaseDate": "2026-12-02",
-      "publishedAgo": "published 13 days ago",
+      "publishedAgo": "published 14 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4638,7 +4679,7 @@
       "oldVersion": "11.2.13",
       "newVersion": "11.2.14",
       "releaseDate": "2026-11-29",
-      "publishedAgo": "published 16 days ago",
+      "publishedAgo": "published 17 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4720,7 +4761,7 @@
       "oldVersion": "5.1.1",
       "newVersion": "5.1.2",
       "releaseDate": "2026-11-25",
-      "publishedAgo": "published 20 days ago",
+      "publishedAgo": "published 21 days ago",
       "isRecent": true,
       "risk": "low",
       "category": "Patch version",
@@ -4754,47 +4795,6 @@
       ]
     },
     {
-      "id": "react-router-dom-7-18-7",
-      "packageName": "react-router-dom",
-      "packageSlug": "react-router-dom",
-      "description": "Declarative routing for React",
-      "oldVersion": "7.18.6",
-      "newVersion": "7.18.7",
-      "releaseDate": "2026-11-24",
-      "publishedAgo": "published 21 days ago",
-      "isRecent": true,
-      "risk": "low",
-      "category": "Patch version",
-      "osv": "No OSV match",
-      "cve": "No CVE match",
-      "reason": "Patch release with no OSV match.",
-      "whyThisMatters": "Patch updates with no vulnerability signal are usually safe to batch into routine maintenance.",
-      "affectedAudience": "React applications, component libraries, and frontend teams using React release workflows.",
-      "recommendedAction": "No urgent action. Include in the next scheduled dependency update.",
-      "whatChanged": "GitHub release note found: v7.18.7.",
-      "githubReleaseTitle": "v7.18.7",
-      "githubReleaseUrl": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.7",
-      "githubReleaseTag": "react-router@7.18.7",
-      "githubReleasePublishedAt": "2026-11-24T18:01:03Z",
-      "releaseNotesExcerpt": "See the changelog for release notes: https://github.com/remix-run/react-router/blob/v7/CHANGELOG.md#v7187",
-      "releaseNotesStatus": "Matched GitHub release by exact npm version tag.",
-      "route": "/package/react-router-dom/7.18.7",
-      "sourceLinks": [
-        {
-          "label": "npm",
-          "href": "https://www.npmjs.com/package/react-router-dom"
-        },
-        {
-          "label": "Repository",
-          "href": "https://github.com/remix-run/react-router"
-        },
-        {
-          "label": "GitHub release",
-          "href": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.7"
-        }
-      ]
-    },
-    {
       "id": "tailwindcss-4-3-5",
       "packageName": "tailwindcss",
       "packageSlug": "tailwindcss",
@@ -4802,7 +4802,7 @@
       "oldVersion": "4.3.4",
       "newVersion": "4.3.5",
       "releaseDate": "2026-11-06",
-      "publishedAgo": "published 39 days ago",
+      "publishedAgo": "published 40 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -4843,7 +4843,7 @@
       "oldVersion": "7.8.5",
       "newVersion": "7.8.6",
       "releaseDate": "2026-11-02",
-      "publishedAgo": "published 43 days ago",
+      "publishedAgo": "published 44 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -4884,7 +4884,7 @@
       "oldVersion": "21.0.3",
       "newVersion": "21.0.4",
       "releaseDate": "2026-10-20",
-      "publishedAgo": "published 56 days ago",
+      "publishedAgo": "published 57 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -4925,7 +4925,7 @@
       "oldVersion": "19.3.0",
       "newVersion": "19.3.1",
       "releaseDate": "2026-10-14",
-      "publishedAgo": "published 62 days ago",
+      "publishedAgo": "published 63 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -4966,7 +4966,7 @@
       "oldVersion": "19.3.0",
       "newVersion": "19.3.1",
       "releaseDate": "2026-10-14",
-      "publishedAgo": "published 62 days ago",
+      "publishedAgo": "published 63 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5007,7 +5007,7 @@
       "oldVersion": "4.6.6",
       "newVersion": "4.6.7",
       "releaseDate": "2026-10-12",
-      "publishedAgo": "published 64 days ago",
+      "publishedAgo": "published 65 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5089,7 +5089,7 @@
       "oldVersion": "6.0.1",
       "newVersion": "6.0.2",
       "releaseDate": "2026-10-05",
-      "publishedAgo": "published 71 days ago",
+      "publishedAgo": "published 72 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5130,7 +5130,7 @@
       "oldVersion": "30.5.1",
       "newVersion": "30.5.2",
       "releaseDate": "2026-09-18",
-      "publishedAgo": "published 88 days ago",
+      "publishedAgo": "published 89 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5171,7 +5171,7 @@
       "oldVersion": "4.9.0",
       "newVersion": "4.9.1",
       "releaseDate": "2026-09-02",
-      "publishedAgo": "published 104 days ago",
+      "publishedAgo": "published 105 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5212,7 +5212,7 @@
       "oldVersion": "16.3.2",
       "newVersion": "16.3.3",
       "releaseDate": "2026-08-27",
-      "publishedAgo": "published 110 days ago",
+      "publishedAgo": "published 111 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5253,7 +5253,7 @@
       "oldVersion": "1.11.22",
       "newVersion": "1.11.23",
       "releaseDate": "2026-08-17",
-      "publishedAgo": "published 120 days ago",
+      "publishedAgo": "published 121 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5294,7 +5294,7 @@
       "oldVersion": "2.5.0",
       "newVersion": "2.5.1",
       "releaseDate": "2026-08-12",
-      "publishedAgo": "published 125 days ago",
+      "publishedAgo": "published 126 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5335,7 +5335,7 @@
       "oldVersion": "0.28.1",
       "newVersion": "0.28.2",
       "releaseDate": "2026-08-08",
-      "publishedAgo": "published 129 days ago",
+      "publishedAgo": "published 130 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5376,7 +5376,7 @@
       "oldVersion": "2.17.4",
       "newVersion": "2.17.5",
       "releaseDate": "2026-06-01",
-      "publishedAgo": "published 197 days ago",
+      "publishedAgo": "published 198 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5413,7 +5413,7 @@
       "oldVersion": "4.18.0",
       "newVersion": "4.18.1",
       "releaseDate": "2026-04-01",
-      "publishedAgo": "published 258 days ago",
+      "publishedAgo": "published 259 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -5454,7 +5454,7 @@
       "oldVersion": "5.16.0",
       "newVersion": "5.16.1",
       "releaseDate": "2026-02-10",
-      "publishedAgo": "published 308 days ago",
+      "publishedAgo": "published 309 days ago",
       "isRecent": false,
       "risk": "low",
       "category": "Patch version",
@@ -6049,7 +6049,7 @@
       "packageName": "react-router-dom",
       "description": "Declarative routing for React",
       "route": "/package/react-router-dom",
-      "latestReleaseRoute": "/package/react-router-dom/7.18.7",
+      "latestReleaseRoute": "/package/react-router-dom/7.18.8",
       "areaSlug": "routing-state-data",
       "areaLabel": "Routing, State, and Data"
     },
@@ -6201,7 +6201,7 @@
       "packageName": "@storybook/react",
       "description": "React component workshop",
       "route": "/package/storybook-react",
-      "latestReleaseRoute": "/package/storybook-react/11.0.6",
+      "latestReleaseRoute": "/package/storybook-react/11.0.7",
       "areaSlug": "testing-storybook",
       "areaLabel": "Testing and Storybook"
     },
@@ -6209,7 +6209,7 @@
       "packageName": "storybook",
       "description": "Component documentation",
       "route": "/package/storybook",
-      "latestReleaseRoute": "/package/storybook/11.0.6",
+      "latestReleaseRoute": "/package/storybook/11.0.7",
       "areaSlug": "testing-storybook",
       "areaLabel": "Testing and Storybook"
     },
@@ -6313,7 +6313,7 @@
       "packageName": "@radix-ui/react-dialog",
       "description": "Accessible dialog primitive",
       "route": "/package/radix-ui-react-dialog",
-      "latestReleaseRoute": "/package/radix-ui-react-dialog/1.3.4",
+      "latestReleaseRoute": "/package/radix-ui-react-dialog/1.3.5",
       "areaSlug": "css-ui",
       "areaLabel": "CSS and UI Libraries"
     },
@@ -6321,7 +6321,7 @@
       "packageName": "@radix-ui/react-popover",
       "description": "Accessible popover primitive",
       "route": "/package/radix-ui-react-popover",
-      "latestReleaseRoute": "/package/radix-ui-react-popover/1.3.4",
+      "latestReleaseRoute": "/package/radix-ui-react-popover/1.4.0",
       "areaSlug": "css-ui",
       "areaLabel": "CSS and UI Libraries"
     },
@@ -6417,7 +6417,7 @@
       "packageName": "ws",
       "description": "WebSocket implementation",
       "route": "/package/ws",
-      "latestReleaseRoute": "/package/ws/8.23.2",
+      "latestReleaseRoute": "/package/ws/8.23.3",
       "areaSlug": "utilities-runtime",
       "areaLabel": "JavaScript Utilities and Runtime"
     },
@@ -6797,7 +6797,7 @@
           "packageName": "react-router-dom",
           "description": "Declarative routing for React",
           "route": "/package/react-router-dom",
-          "latestReleaseRoute": "/package/react-router-dom/7.18.7",
+          "latestReleaseRoute": "/package/react-router-dom/7.18.8",
           "areaSlug": "routing-state-data",
           "areaLabel": "Routing, State, and Data"
         },
@@ -6879,7 +6879,7 @@
           "packageName": "@storybook/react",
           "description": "React component workshop",
           "route": "/package/storybook-react",
-          "latestReleaseRoute": "/package/storybook-react/11.0.6",
+          "latestReleaseRoute": "/package/storybook-react/11.0.7",
           "areaSlug": "testing-storybook",
           "areaLabel": "Testing and Storybook"
         },
@@ -6943,7 +6943,7 @@
           "packageName": "storybook",
           "description": "Component documentation",
           "route": "/package/storybook",
-          "latestReleaseRoute": "/package/storybook/11.0.6",
+          "latestReleaseRoute": "/package/storybook/11.0.7",
           "areaSlug": "testing-storybook",
           "areaLabel": "Testing and Storybook"
         },
@@ -6992,7 +6992,7 @@
           "packageName": "@radix-ui/react-dialog",
           "description": "Accessible dialog primitive",
           "route": "/package/radix-ui-react-dialog",
-          "latestReleaseRoute": "/package/radix-ui-react-dialog/1.3.4",
+          "latestReleaseRoute": "/package/radix-ui-react-dialog/1.3.5",
           "areaSlug": "css-ui",
           "areaLabel": "CSS and UI Libraries"
         },
@@ -7000,7 +7000,7 @@
           "packageName": "@radix-ui/react-popover",
           "description": "Accessible popover primitive",
           "route": "/package/radix-ui-react-popover",
-          "latestReleaseRoute": "/package/radix-ui-react-popover/1.3.4",
+          "latestReleaseRoute": "/package/radix-ui-react-popover/1.4.0",
           "areaSlug": "css-ui",
           "areaLabel": "CSS and UI Libraries"
         },
@@ -7185,7 +7185,7 @@
           "packageName": "ws",
           "description": "WebSocket implementation",
           "route": "/package/ws",
-          "latestReleaseRoute": "/package/ws/8.23.2",
+          "latestReleaseRoute": "/package/ws/8.23.3",
           "areaSlug": "utilities-runtime",
           "areaLabel": "JavaScript Utilities and Runtime"
         }
@@ -7838,6 +7838,11 @@
       "title": "typescript 7.0.2 npm major version update",
       "description": "typescript 7.0.2 frontend npm update risk: Major version release detected. OSV: No OSV match. CVE: No CVE match. Recommended action: Review changes before updating. Test in staging before merging. GitHub release notes were..."
     },
+    "/package/radix-ui-react-popover/1.4.0": {
+      "path": "/package/radix-ui-react-popover/1.4.0",
+      "title": "@radix-ui/react-popover 1.4.0 npm minor version update",
+      "description": "@radix-ui/react-popover 1.4.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance."
+    },
     "/package/lucide-react/1.93.0": {
       "path": "/package/lucide-react/1.93.0",
       "title": "lucide-react 1.93.0 npm minor version update",
@@ -7882,11 +7887,6 @@
       "path": "/package/ky/2.3.0",
       "title": "ky 2.3.0 npm minor version update",
       "description": "ky 2.3.0 frontend npm update risk: Minor version release detected with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Batch with normal dependency maintenance. GitHub release notes were..."
-    },
-    "/package/ws/8.23.2": {
-      "path": "/package/ws/8.23.2",
-      "title": "ws 8.23.2 npm release-note review update",
-      "description": "ws 8.23.2 frontend npm update risk: Release notes mention security language, but no OSV or CVE match was found. OSV: No OSV match. CVE: No CVE match. Recommended action: Review if used. Confirm against OSV and CVE before..."
     },
     "/package/sass/1.109.0": {
       "path": "/package/sass/1.109.0",
@@ -7968,6 +7968,31 @@
       "title": "turbo 2.11.16 npm patch version update",
       "description": "turbo 2.11.16 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
     },
+    "/package/react-router-dom/7.18.8": {
+      "path": "/package/react-router-dom/7.18.8",
+      "title": "react-router-dom 7.18.8 npm patch version update",
+      "description": "react-router-dom 7.18.8 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+    },
+    "/package/storybook-react/11.0.7": {
+      "path": "/package/storybook-react/11.0.7",
+      "title": "@storybook/react 11.0.7 npm patch version update",
+      "description": "@storybook/react 11.0.7 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+    },
+    "/package/storybook/11.0.7": {
+      "path": "/package/storybook/11.0.7",
+      "title": "storybook 11.0.7 npm patch version update",
+      "description": "storybook 11.0.7 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+    },
+    "/package/radix-ui-react-dialog/1.3.5": {
+      "path": "/package/radix-ui-react-dialog/1.3.5",
+      "title": "@radix-ui/react-dialog 1.3.5 npm patch version update",
+      "description": "@radix-ui/react-dialog 1.3.5 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+    },
+    "/package/ws/8.23.3": {
+      "path": "/package/ws/8.23.3",
+      "title": "ws 8.23.3 npm patch version update",
+      "description": "ws 8.23.3 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
+    },
     "/package/next/16.5.2": {
       "path": "/package/next/16.5.2",
       "title": "next 16.5.2 npm patch version update",
@@ -7997,16 +8022,6 @@
       "path": "/package/swc-core/1.16.31",
       "title": "@swc/core 1.16.31 npm patch version update",
       "description": "@swc/core 1.16.31 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-    },
-    "/package/storybook-react/11.0.6": {
-      "path": "/package/storybook-react/11.0.6",
-      "title": "@storybook/react 11.0.6 npm patch version update",
-      "description": "@storybook/react 11.0.6 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-    },
-    "/package/storybook/11.0.6": {
-      "path": "/package/storybook/11.0.6",
-      "title": "storybook 11.0.6 npm patch version update",
-      "description": "storybook 11.0.6 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
     },
     "/package/msw/3.0.11": {
       "path": "/package/msw/3.0.11",
@@ -8048,16 +8063,6 @@
       "title": "@tanstack/react-query 5.108.7 npm patch version update",
       "description": "@tanstack/react-query 5.108.7 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
     },
-    "/package/radix-ui-react-dialog/1.3.4": {
-      "path": "/package/radix-ui-react-dialog/1.3.4",
-      "title": "@radix-ui/react-dialog 1.3.4 npm patch version update",
-      "description": "@radix-ui/react-dialog 1.3.4 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-    },
-    "/package/radix-ui-react-popover/1.3.4": {
-      "path": "/package/radix-ui-react-popover/1.3.4",
-      "title": "@radix-ui/react-popover 1.3.4 npm patch version update",
-      "description": "@radix-ui/react-popover 1.3.4 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-    },
     "/package/solid-js/2.0.5": {
       "path": "/package/solid-js/2.0.5",
       "title": "solid-js 2.0.5 npm patch version update",
@@ -8097,11 +8102,6 @@
       "path": "/package/vitest/5.1.2",
       "title": "vitest 5.1.2 npm patch version update",
       "description": "vitest 5.1.2 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
-    },
-    "/package/react-router-dom/7.18.7": {
-      "path": "/package/react-router-dom/7.18.7",
-      "title": "react-router-dom 7.18.7 npm patch version update",
-      "description": "react-router-dom 7.18.7 frontend npm update risk: Patch release with no OSV match. OSV: No OSV match. CVE: No CVE match. Recommended action: No urgent action. Include in the next scheduled dependency update."
     },
     "/package/tailwindcss/4.3.5": {
       "path": "/package/tailwindcss/4.3.5",
