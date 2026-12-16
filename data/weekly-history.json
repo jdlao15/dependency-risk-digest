@@ -2,10 +2,10 @@
   {
     "week": "Week 51, 2026",
     "dateRange": "Dec 14 - Dec 20",
-    "risky": 28,
+    "risky": 29,
     "breaking": 3,
     "security": 1,
-    "safe": 54,
+    "safe": 53,
     "total": 82,
     "topSignals": [
       {
@@ -46,9 +46,27 @@
       },
       {
         "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.92.0",
+        "route": "/package/lucide-react/1.93.0",
         "risk": "review",
-        "newVersion": "1.92.0",
+        "newVersion": "1.93.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "astro",
+        "route": "/package/astro/7.5.2",
+        "risk": "review",
+        "newVersion": "7.5.2",
+        "reason": "Release notes mention security language, but no OSV or CVE match was found.",
+        "recommendedAction": "Review if used. Confirm against OSV and CVE before treating this as a security fix.",
+        "whyThisMatters": "Security wording in release notes is an unverified signal until an OSV advisory or CVE confirms it."
+      },
+      {
+        "packageName": "cypress",
+        "route": "/package/cypress/16.6.0",
+        "risk": "review",
+        "newVersion": "16.6.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -61,28 +79,10 @@
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "@typescript-eslint/eslint-plugin",
-        "route": "/package/typescript-eslint-eslint-plugin/8.76.0",
-        "risk": "review",
-        "newVersion": "8.76.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "rollup",
-        "route": "/package/rollup/4.71.0",
-        "risk": "review",
-        "newVersion": "4.71.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w51",
-    "generatedAt": "2026-12-15T10:51:48.264Z"
+    "generatedAt": "2026-12-16T06:37:56.768Z"
   },
   {
     "week": "Week 50, 2026",
