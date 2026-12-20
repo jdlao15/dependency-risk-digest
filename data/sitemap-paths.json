@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:40:45.103Z",
+  "generatedAt": "2026-12-20T17:49:43.732Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -111,13 +111,13 @@
     "/package/remix-run-react",
     "/package/remix-run-react/2.17.5",
     "/package/rollup",
-    "/package/rollup/5.0.4",
+    "/package/rollup/5.1.0",
     "/package/sass",
     "/package/sass/2.2.0",
     "/package/semver",
     "/package/semver/7.8.6",
     "/package/solid-js",
-    "/package/solid-js/2.0.5",
+    "/package/solid-js/2.0.6",
     "/package/storybook",
     "/package/storybook-react",
     "/package/storybook-react/11.0.7",
@@ -125,9 +125,9 @@
     "/package/styled-components",
     "/package/styled-components/6.7.0",
     "/package/svelte",
-    "/package/svelte/5.62.0",
+    "/package/svelte/5.63.0",
     "/package/swc-core",
-    "/package/swc-core/1.16.31",
+    "/package/swc-core/1.16.32",
     "/package/swr",
     "/package/swr/2.5.1",
     "/package/tailwind-merge",
@@ -207,6 +207,7 @@
     "/weekly/2026-w48",
     "/weekly/2026-w49",
     "/weekly/2026-w50",
-    "/weekly/2026-w51"
+    "/weekly/2026-w51",
+    "/weekly/2026-w52"
   ]
 }
