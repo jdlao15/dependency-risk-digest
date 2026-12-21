@@ -1,11 +1,11 @@
 [
   {
     "week": "Week 52, 2026",
-    "dateRange": "Dec 14 - Dec 20",
-    "risky": 28,
+    "dateRange": "Dec 21 - Dec 27",
+    "risky": 27,
     "breaking": 2,
     "security": 1,
-    "safe": 54,
+    "safe": 55,
     "total": 82,
     "topSignals": [
       {
@@ -36,19 +36,37 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
-        "packageName": "svelte",
-        "route": "/package/svelte/5.63.0",
+        "packageName": "rollup",
+        "route": "/package/rollup/5.2.0",
         "risk": "review",
-        "newVersion": "5.63.0",
+        "newVersion": "5.2.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "rollup",
-        "route": "/package/rollup/5.1.0",
+        "packageName": "@typescript-eslint/parser",
+        "route": "/package/typescript-eslint-parser/8.77.0",
         "risk": "review",
-        "newVersion": "5.1.0",
+        "newVersion": "8.77.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@typescript-eslint/eslint-plugin",
+        "route": "/package/typescript-eslint-eslint-plugin/8.77.0",
+        "risk": "review",
+        "newVersion": "8.77.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "svelte",
+        "route": "/package/svelte/5.63.0",
+        "risk": "review",
+        "newVersion": "5.63.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -61,28 +79,10 @@
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "react-hook-form",
-        "route": "/package/react-hook-form/7.94.0",
-        "risk": "review",
-        "newVersion": "7.94.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "ws",
-        "route": "/package/ws/8.23.4",
-        "risk": "review",
-        "newVersion": "8.23.4",
-        "reason": "Release notes mention security language, but no OSV or CVE match was found.",
-        "recommendedAction": "Review if used. Confirm against OSV and CVE before treating this as a security fix.",
-        "whyThisMatters": "Security wording in release notes is an unverified signal until an OSV advisory or CVE confirms it."
       }
     ],
     "route": "/weekly/2026-w52",
-    "generatedAt": "2026-12-20T17:49:43.732Z"
+    "generatedAt": "2026-12-21T21:42:26.920Z"
   },
   {
     "week": "Week 51, 2026",
