@@ -36,10 +36,28 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
+        "packageName": "lucide-react",
+        "route": "/package/lucide-react/1.96.0",
+        "risk": "review",
+        "newVersion": "1.96.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
         "packageName": "@vitejs/plugin-react",
         "route": "/package/vitejs-plugin-react/6.4.0",
         "risk": "review",
         "newVersion": "6.4.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@reduxjs/toolkit",
+        "route": "/package/reduxjs-toolkit/2.17.0",
+        "risk": "review",
+        "newVersion": "2.17.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -54,35 +72,17 @@
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "@storybook/react",
-        "route": "/package/storybook-react/11.1.0",
+        "packageName": "cypress",
+        "route": "/package/cypress/16.7.0",
         "risk": "review",
-        "newVersion": "11.1.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "storybook",
-        "route": "/package/storybook/11.1.0",
-        "risk": "review",
-        "newVersion": "11.1.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "sass",
-        "route": "/package/sass/2.3.0",
-        "risk": "review",
-        "newVersion": "2.3.0",
+        "newVersion": "16.7.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w52",
-    "generatedAt": "2026-12-22T19:56:14.719Z"
+    "generatedAt": "2026-12-23T19:37:38.162Z"
   },
   {
     "week": "Week 51, 2026",
