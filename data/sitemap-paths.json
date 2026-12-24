@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:37:38.162Z",
+  "generatedAt": "2026-12-24T19:33:30.603Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -157,7 +157,7 @@
     "/package/uuid",
     "/package/uuid/14.0.3",
     "/package/vite",
-    "/package/vite/8.4.5",
+    "/package/vite/8.4.6",
     "/package/vitejs-plugin-react",
     "/package/vitejs-plugin-react/6.4.0",
     "/package/vitest",
@@ -165,7 +165,7 @@
     "/package/vue",
     "/package/vue/3.5.48",
     "/package/webpack",
-    "/package/webpack/5.114.2",
+    "/package/webpack/5.114.3",
     "/package/ws",
     "/package/ws/8.23.4",
     "/package/yup",
