@@ -1,5 +1,90 @@
 [
   {
+    "week": "Week 53, 2026",
+    "dateRange": "Dec 21 - Dec 27",
+    "risky": 29,
+    "breaking": 2,
+    "security": 1,
+    "safe": 53,
+    "total": 82,
+    "topSignals": [
+      {
+        "packageName": "nuxt",
+        "route": "/package/nuxt/4.7.1",
+        "risk": "critical",
+        "newVersion": "4.7.1",
+        "reason": "Critical OSV vulnerability signal found for this release.",
+        "recommendedAction": "Update recommended. Prioritize this package before routine maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Critical vulnerability signals can affect production applications or build systems with little warning."
+      },
+      {
+        "packageName": "@testing-library/jest-dom",
+        "route": "/package/testing-library-jest-dom/8.0.0",
+        "risk": "breaking",
+        "newVersion": "8.0.0",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
+      },
+      {
+        "packageName": "tsup",
+        "route": "/package/tsup/9.0.0",
+        "risk": "breaking",
+        "newVersion": "9.0.0",
+        "reason": "Major version release detected.",
+        "recommendedAction": "Review changes before updating. Test in staging before merging. GitHub release notes were found for review.",
+        "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
+      },
+      {
+        "packageName": "pnpm",
+        "route": "/package/pnpm/12.31.0",
+        "risk": "review",
+        "newVersion": "12.31.0",
+        "reason": "Release notes mention security language, but no OSV or CVE match was found.",
+        "recommendedAction": "Review if used. Confirm against OSV and CVE before treating this as a security fix.",
+        "whyThisMatters": "Security wording in release notes is an unverified signal until an OSV advisory or CVE confirms it."
+      },
+      {
+        "packageName": "lucide-react",
+        "route": "/package/lucide-react/1.96.0",
+        "risk": "review",
+        "newVersion": "1.96.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@vitejs/plugin-react",
+        "route": "/package/vitejs-plugin-react/6.4.0",
+        "risk": "review",
+        "newVersion": "6.4.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@reduxjs/toolkit",
+        "route": "/package/reduxjs-toolkit/2.17.0",
+        "risk": "review",
+        "newVersion": "2.17.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "axios",
+        "route": "/package/axios/1.23.0",
+        "risk": "review",
+        "newVersion": "1.23.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      }
+    ],
+    "route": "/weekly/2026-w53",
+    "generatedAt": "2026-12-27T18:29:45.262Z"
+  },
+  {
     "week": "Week 52, 2026",
     "dateRange": "Dec 21 - Dec 27",
     "risky": 30,

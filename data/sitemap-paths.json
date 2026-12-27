@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:10:02.062Z",
+  "generatedAt": "2026-12-27T18:29:45.262Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -93,9 +93,9 @@
     "/package/prettier",
     "/package/prettier/3.10.3",
     "/package/radix-ui-react-dialog",
-    "/package/radix-ui-react-dialog/1.3.7",
+    "/package/radix-ui-react-dialog/1.3.8",
     "/package/radix-ui-react-popover",
-    "/package/radix-ui-react-popover/1.5.0",
+    "/package/radix-ui-react-popover/1.5.1",
     "/package/react",
     "/package/react-dom",
     "/package/react-dom/19.3.1",
@@ -135,7 +135,7 @@
     "/package/tailwindcss",
     "/package/tailwindcss/4.3.5",
     "/package/tanstack-react-query",
-    "/package/tanstack-react-query/5.108.10",
+    "/package/tanstack-react-query/5.108.11",
     "/package/testing-library-jest-dom",
     "/package/testing-library-jest-dom/8.0.0",
     "/package/testing-library-react",
@@ -208,6 +208,7 @@
     "/weekly/2026-w49",
     "/weekly/2026-w50",
     "/weekly/2026-w51",
-    "/weekly/2026-w52"
+    "/weekly/2026-w52",
+    "/weekly/2026-w53"
   ]
 }
