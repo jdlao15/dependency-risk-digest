@@ -1,11 +1,11 @@
 [
   {
     "week": "Week 53, 2026",
-    "dateRange": "Dec 21 - Dec 27",
-    "risky": 29,
+    "dateRange": "Dec 28 - Jan 3",
+    "risky": 28,
     "breaking": 2,
     "security": 1,
-    "safe": 53,
+    "safe": 54,
     "total": 82,
     "topSignals": [
       {
@@ -36,6 +36,33 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
+        "packageName": "@typescript-eslint/parser",
+        "route": "/package/typescript-eslint-parser/8.79.0",
+        "risk": "review",
+        "newVersion": "8.79.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@typescript-eslint/eslint-plugin",
+        "route": "/package/typescript-eslint-eslint-plugin/8.79.0",
+        "risk": "review",
+        "newVersion": "8.79.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "@tanstack/react-query",
+        "route": "/package/tanstack-react-query/5.109.0",
+        "risk": "review",
+        "newVersion": "5.109.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
         "packageName": "pnpm",
         "route": "/package/pnpm/12.31.0",
         "risk": "review",
@@ -52,37 +79,10 @@
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "@vitejs/plugin-react",
-        "route": "/package/vitejs-plugin-react/6.4.0",
-        "risk": "review",
-        "newVersion": "6.4.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "@reduxjs/toolkit",
-        "route": "/package/reduxjs-toolkit/2.17.0",
-        "risk": "review",
-        "newVersion": "2.17.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "axios",
-        "route": "/package/axios/1.23.0",
-        "risk": "review",
-        "newVersion": "1.23.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w53",
-    "generatedAt": "2026-12-27T18:29:45.262Z"
+    "generatedAt": "2026-12-28T23:24:54.777Z"
   },
   {
     "week": "Week 52, 2026",
