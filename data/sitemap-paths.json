@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:24:54.777Z",
+  "generatedAt": "2026-12-29T20:49:27.332Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -53,7 +53,7 @@
     "/package/gatsby",
     "/package/gatsby/5.16.2",
     "/package/graphql",
-    "/package/graphql/17.1.0",
+    "/package/graphql/17.2.0",
     "/package/happy-dom",
     "/package/happy-dom/21.0.4",
     "/package/immer",
@@ -165,7 +165,7 @@
     "/package/vue",
     "/package/vue/3.5.48",
     "/package/webpack",
-    "/package/webpack/5.114.4",
+    "/package/webpack/5.114.5",
     "/package/ws",
     "/package/ws/8.23.4",
     "/package/yup",
