@@ -2,10 +2,10 @@
   {
     "week": "Week 53, 2026",
     "dateRange": "Dec 28 - Jan 3",
-    "risky": 28,
+    "risky": 29,
     "breaking": 2,
     "security": 1,
-    "safe": 54,
+    "safe": 53,
     "total": 82,
     "topSignals": [
       {
@@ -36,19 +36,28 @@
         "whyThisMatters": "Major releases often change defaults, APIs, or runtime behavior that can break frontend builds."
       },
       {
-        "packageName": "svelte",
-        "route": "/package/svelte/5.64.0",
+        "packageName": "framer-motion",
+        "route": "/package/framer-motion/15.1.0",
         "risk": "review",
-        "newVersion": "5.64.0",
+        "newVersion": "15.1.0",
+        "reason": "Minor version release detected with no OSV match.",
+        "recommendedAction": "Review if used. Batch with normal dependency maintenance.",
+        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
+      },
+      {
+        "packageName": "lucide-react",
+        "route": "/package/lucide-react/1.98.0",
+        "risk": "review",
+        "newVersion": "1.98.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       },
       {
-        "packageName": "lucide-react",
-        "route": "/package/lucide-react/1.97.0",
+        "packageName": "svelte",
+        "route": "/package/svelte/5.64.0",
         "risk": "review",
-        "newVersion": "1.97.0",
+        "newVersion": "5.64.0",
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
@@ -70,19 +79,10 @@
         "reason": "Minor version release detected with no OSV match.",
         "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
         "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
-      },
-      {
-        "packageName": "@typescript-eslint/eslint-plugin",
-        "route": "/package/typescript-eslint-eslint-plugin/8.79.0",
-        "risk": "review",
-        "newVersion": "8.79.0",
-        "reason": "Minor version release detected with no OSV match.",
-        "recommendedAction": "Review if used. Batch with normal dependency maintenance. GitHub release notes were found for review.",
-        "whyThisMatters": "Minor updates are often safe but can still change defaults or transitive behavior."
       }
     ],
     "route": "/weekly/2026-w53",
-    "generatedAt": "2026-12-30T23:33:39.909Z"
+    "generatedAt": "2026-12-31T20:34:34.983Z"
   },
   {
     "week": "Week 52, 2026",
