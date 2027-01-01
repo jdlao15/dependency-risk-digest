@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:34:34.983Z",
+  "generatedAt": "2027-01-01T20:53:53.274Z",
   "paths": [
     "/category/build-tooling",
     "/category/core-frameworks",
@@ -15,7 +15,7 @@
     "/package/apollo-client",
     "/package/apollo-client/4.3.12",
     "/package/astro",
-    "/package/astro/7.5.7",
+    "/package/astro/7.5.8",
     "/package/autoprefixer",
     "/package/autoprefixer/10.7.1",
     "/package/axios",
@@ -51,7 +51,7 @@
     "/package/framer-motion",
     "/package/framer-motion/15.1.0",
     "/package/gatsby",
-    "/package/gatsby/5.16.4",
+    "/package/gatsby/5.16.5",
     "/package/graphql",
     "/package/graphql/17.2.0",
     "/package/happy-dom",
@@ -63,7 +63,7 @@
     "/package/ky",
     "/package/ky/2.3.0",
     "/package/less",
-    "/package/less/4.9.1",
+    "/package/less/4.11.0",
     "/package/lodash",
     "/package/lodash/4.18.1",
     "/package/lucide-react",
@@ -100,7 +100,7 @@
     "/package/react-dom",
     "/package/react-dom/19.3.1",
     "/package/react-hook-form",
-    "/package/react-hook-form/7.94.0",
+    "/package/react-hook-form/7.95.0",
     "/package/react-router-dom",
     "/package/react-router-dom/7.18.8",
     "/package/react/19.3.1",
@@ -163,7 +163,7 @@
     "/package/vitest",
     "/package/vitest/5.1.2",
     "/package/vue",
-    "/package/vue/3.5.48",
+    "/package/vue/3.5.49",
     "/package/webpack",
     "/package/webpack/5.114.5",
     "/package/ws",
@@ -209,6 +209,7 @@
     "/weekly/2026-w50",
     "/weekly/2026-w51",
     "/weekly/2026-w52",
-    "/weekly/2026-w53"
+    "/weekly/2026-w53",
+    "/weekly/2027-w01"
   ]
 }
